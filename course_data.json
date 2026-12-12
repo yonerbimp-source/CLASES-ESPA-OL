@@ -1,0 +1,4463 @@
+[
+  {
+    "id": 1,
+    "name": "Greetings and introductions",
+    "unit": "First conversations",
+    "goal": "Greet people, ask how they are, and say goodbye in Spanish.",
+    "rule": "¡Hola! means “Hello!”; buenos días is “Good morning.” Spanish questions use ¿ at the beginning and ? at the end.",
+    "scene": "park",
+    "vocab": [
+      {
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      {
+        "es": "¡Buenos días!",
+        "en": "Good morning!"
+      },
+      {
+        "es": "¿Cómo estás?",
+        "en": "How are you?"
+      },
+      {
+        "es": "¡Adiós!",
+        "en": "Goodbye!"
+      },
+      {
+        "es": "Mi nombre es...",
+        "en": "My name is..."
+      },
+      {
+        "es": "Mucho gusto.",
+        "en": "Nice to meet you."
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Buenos días!",
+        "en": "Good morning!"
+      },
+      {
+        "who": "Emma",
+        "es": "¿Cómo estás?",
+        "en": "How are you?"
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Adiós!",
+        "en": "Goodbye!"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Hello, Daniel.",
+        "answer": "Hola, Daniel.",
+        "accepted": []
+      },
+      {
+        "en": "Good morning, Rosa.",
+        "answer": "Buenos días, Rosa.",
+        "accepted": []
+      },
+      {
+        "en": "How are you?",
+        "answer": "¿Cómo estás?",
+        "accepted": []
+      },
+      {
+        "en": "My name is Emma.",
+        "answer": "Mi nombre es Emma.",
+        "accepted": [
+          "Me llamo Emma."
+        ]
+      },
+      {
+        "en": "Nice to meet you, Marcos.",
+        "answer": "Mucho gusto, Marcos.",
+        "accepted": []
+      },
+      {
+        "en": "Good morning, Mr. Lopez.",
+        "answer": "Buenos días, señor López.",
+        "accepted": []
+      },
+      {
+        "en": "Hello, friend.",
+        "answer": "Hola, amiga.",
+        "accepted": [
+          "Hola, amigo."
+        ]
+      },
+      {
+        "en": "My name is Daniel.",
+        "answer": "Mi nombre es Daniel.",
+        "accepted": [
+          "Me llamo Daniel."
+        ]
+      },
+      {
+        "en": "Nice to meet you, Laura.",
+        "answer": "Mucho gusto, Laura.",
+        "accepted": []
+      },
+      {
+        "en": "Goodbye, Pedro.",
+        "answer": "Adiós, Pedro.",
+        "accepted": [
+          "Hasta luego, Pedro."
+        ]
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 1 · First conversations",
+    "spanishTitle": "Saludos y presentaciones"
+  },
+  {
+    "id": 2,
+    "name": "Getting to know someone",
+    "unit": "First conversations",
+    "goal": "Ask names, say where you are from, and thank someone.",
+    "rule": "¿Cómo te llamas? means “What is your name?” Soy de... means “I am from...” Use ¿De dónde eres? to ask someone’s origin.",
+    "scene": "park",
+    "vocab": [
+      {
+        "es": "¿Cómo te llamas?",
+        "en": "What is your name?"
+      },
+      {
+        "es": "Soy de...",
+        "en": "I am from..."
+      },
+      {
+        "es": "¿De dónde eres?",
+        "en": "Where are you from?"
+      },
+      {
+        "es": "Amigo o amiga",
+        "en": "Friend"
+      },
+      {
+        "es": "¡Bienvenido!",
+        "en": "Welcome!"
+      },
+      {
+        "es": "¡Gracias!",
+        "en": "Thank you!"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      {
+        "who": "Daniel",
+        "es": "¿De dónde eres?",
+        "en": "Where are you from?"
+      },
+      {
+        "who": "Emma",
+        "es": "Soy de Santo Domingo.",
+        "en": "I am from Santo Domingo."
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Gracias!",
+        "en": "Thank you!"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "What is your name?",
+        "answer": "¿Cómo te llamas?",
+        "accepted": [
+          "¿Cuál es tu nombre?"
+        ]
+      },
+      {
+        "en": "My name is Laura.",
+        "answer": "Mi nombre es Laura.",
+        "accepted": [
+          "Me llamo Laura."
+        ]
+      },
+      {
+        "en": "Where are you from?",
+        "answer": "¿De dónde eres?",
+        "accepted": []
+      },
+      {
+        "en": "I am from Santo Domingo.",
+        "answer": "Soy de Santo Domingo.",
+        "accepted": []
+      },
+      {
+        "en": "She is my friend.",
+        "answer": "Ella es mi amiga.",
+        "accepted": []
+      },
+      {
+        "en": "Welcome to my house.",
+        "answer": "Bienvenido a mi casa.",
+        "accepted": []
+      },
+      {
+        "en": "Thank you, Daniel.",
+        "answer": "Gracias, Daniel.",
+        "accepted": [
+          "Muchas gracias, Daniel."
+        ]
+      },
+      {
+        "en": "I am from the Dominican Republic.",
+        "answer": "Soy de la República Dominicana.",
+        "accepted": []
+      },
+      {
+        "en": "He is my friend.",
+        "answer": "Él es mi amigo.",
+        "accepted": []
+      },
+      {
+        "en": "Are you from Santiago?",
+        "answer": "¿Eres de Santiago?",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 1 · First conversations",
+    "spanishTitle": "Conocer a alguien"
+  },
+  {
+    "id": 3,
+    "name": "Subject pronouns",
+    "unit": "First conversations",
+    "goal": "Use Spanish subject pronouns in simple sentences.",
+    "rule": "Yo = I; tú = you (informal); él = he; ella = she; nosotros/nosotras = we; ellos/ellas = they. Spanish often omits the subject pronoun because the verb identifies it.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Yo",
+        "en": "I"
+      },
+      {
+        "es": "Tú o ustedes",
+        "en": "You"
+      },
+      {
+        "es": "Él",
+        "en": "He"
+      },
+      {
+        "es": "Ella",
+        "en": "She"
+      },
+      {
+        "es": "Nosotros",
+        "en": "We"
+      },
+      {
+        "es": "Ellos o ellas",
+        "en": "They"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Yo soy Emma.",
+        "en": "I am Emma."
+      },
+      {
+        "who": "Daniel",
+        "es": "Tú eres mi amigo.",
+        "en": "You are my friend."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella es estudiante.",
+        "en": "She is a student."
+      },
+      {
+        "who": "Daniel",
+        "es": "Somos compañeros de clase.",
+        "en": "We are classmates."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I am Ana.",
+        "answer": "Yo soy Ana.",
+        "accepted": []
+      },
+      {
+        "en": "You are Pedro.",
+        "answer": "Tú eres Pedro.",
+        "accepted": []
+      },
+      {
+        "en": "He is my brother.",
+        "answer": "Él es mi hermano.",
+        "accepted": []
+      },
+      {
+        "en": "She is my aunt.",
+        "answer": "Ella es mi tía.",
+        "accepted": []
+      },
+      {
+        "en": "We are students.",
+        "answer": "Nosotros somos estudiantes.",
+        "accepted": []
+      },
+      {
+        "en": "They are teachers.",
+        "answer": "Ellos son maestros.",
+        "accepted": []
+      },
+      {
+        "en": "They are friends.",
+        "answer": "Ellas son amigas.",
+        "accepted": []
+      },
+      {
+        "en": "It is a cat.",
+        "answer": "Es un gato.",
+        "accepted": []
+      },
+      {
+        "en": "You are kind.",
+        "answer": "Ustedes son amables.",
+        "accepted": []
+      },
+      {
+        "en": "I am your friend.",
+        "answer": "Yo soy tu amigo.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 1 · First conversations",
+    "spanishTitle": "Pronombres personales"
+  },
+  {
+    "id": 4,
+    "name": "Ser and estar: affirmative",
+    "unit": "First conversations",
+    "goal": "Distinguish ser (identity) from estar (state or location).",
+    "rule": "Ser describes identity or profession: ella es maestra. Estar expresses a state or location: estoy feliz; estamos en casa.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Yo soy o estoy",
+        "en": "I am"
+      },
+      {
+        "es": "Tú eres o estás",
+        "en": "You are"
+      },
+      {
+        "es": "Él es o está",
+        "en": "He is"
+      },
+      {
+        "es": "Ella es o está",
+        "en": "She is"
+      },
+      {
+        "es": "Somos o estamos",
+        "en": "We are"
+      },
+      {
+        "es": "Son o están",
+        "en": "They are"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Estoy feliz.",
+        "en": "I am happy."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella es maestra.",
+        "en": "She is a teacher."
+      },
+      {
+        "who": "Emma",
+        "es": "Estamos listos.",
+        "en": "We are ready."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ellos están en casa.",
+        "en": "They are at home."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I am happy.",
+        "answer": "Yo estoy contenta.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin is a doctor.",
+        "answer": "Mi primo es doctor.",
+        "accepted": []
+      },
+      {
+        "en": "She is at home.",
+        "answer": "Ella está en casa.",
+        "accepted": []
+      },
+      {
+        "en": "We are ready.",
+        "answer": "Nosotros estamos listos.",
+        "accepted": []
+      },
+      {
+        "en": "You are smart.",
+        "answer": "Tú eres inteligente.",
+        "accepted": []
+      },
+      {
+        "en": "They are tired.",
+        "answer": "Ellos están cansados.",
+        "accepted": []
+      },
+      {
+        "en": "My sister is a student.",
+        "answer": "Mi hermana es estudiante.",
+        "accepted": []
+      },
+      {
+        "en": "The door is open.",
+        "answer": "La puerta está abierta.",
+        "accepted": []
+      },
+      {
+        "en": "My parents are here.",
+        "answer": "Mis padres están aquí.",
+        "accepted": []
+      },
+      {
+        "en": "The book is interesting.",
+        "answer": "El libro es interesante.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 1 · First conversations",
+    "spanishTitle": "Ser y estar"
+  },
+  {
+    "id": 5,
+    "name": "Negatives and questions",
+    "unit": "First conversations",
+    "goal": "Ask simple questions and make negative statements.",
+    "rule": "Put no before a conjugated verb for negatives: no estamos cansados. To ask a question, use ¿...?: ¿Estás listo?",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Yo no soy o estoy",
+        "en": "I am not"
+      },
+      {
+        "es": "Él no es o está",
+        "en": "He isn't"
+      },
+      {
+        "es": "Ellos no son o están",
+        "en": "They aren't"
+      },
+      {
+        "es": "¿Eres o estás...?",
+        "en": "Are you...?"
+      },
+      {
+        "es": "¿Es o está ella...?",
+        "en": "Is she...?"
+      },
+      {
+        "es": "Sí, lo soy.",
+        "en": "Yes, I am."
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Estás listo?",
+        "en": "Are you ready?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Sí, lo estoy.",
+        "en": "Yes, I am."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella no llega tarde.",
+        "en": "She is not late."
+      },
+      {
+        "who": "Daniel",
+        "es": "No estamos cansados.",
+        "en": "We are not tired."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I am not sad.",
+        "answer": "No estoy triste.",
+        "accepted": []
+      },
+      {
+        "en": "Are you ready?",
+        "answer": "¿Estás listo?",
+        "accepted": []
+      },
+      {
+        "en": "He is not sick.",
+        "answer": "Él no está enfermo.",
+        "accepted": []
+      },
+      {
+        "en": "Is she a teacher?",
+        "answer": "¿Ella es maestra?",
+        "accepted": []
+      },
+      {
+        "en": "We are not brothers.",
+        "answer": "No somos hermanos.",
+        "accepted": []
+      },
+      {
+        "en": "Are they here?",
+        "answer": "¿Ellos están aquí?",
+        "accepted": []
+      },
+      {
+        "en": "The window is not open.",
+        "answer": "La ventana no está abierta.",
+        "accepted": []
+      },
+      {
+        "en": "Is your uncle busy?",
+        "answer": "¿Tu tío está ocupado?",
+        "accepted": []
+      },
+      {
+        "en": "I am not a doctor.",
+        "answer": "Yo no soy médico.",
+        "accepted": []
+      },
+      {
+        "en": "Is this a table?",
+        "answer": "¿Es esto una mesa?",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 1 · First conversations",
+    "spanishTitle": "Negaciones y preguntas"
+  },
+  {
+    "id": 6,
+    "name": "My family",
+    "unit": "People and objects",
+    "goal": "Identify relatives and speak about your family.",
+    "rule": "Mi means “my”: mi madre, mi padre. The possessive mi does not change for masculine or feminine nouns.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Madre",
+        "en": "Mother"
+      },
+      {
+        "es": "Padre",
+        "en": "Father"
+      },
+      {
+        "es": "Hermano",
+        "en": "Brother"
+      },
+      {
+        "es": "Hermana",
+        "en": "Sister"
+      },
+      {
+        "es": "Tía",
+        "en": "Aunt"
+      },
+      {
+        "es": "Tío",
+        "en": "Uncle"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Esta es mi madre.",
+        "en": "This is my mother."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi padre es amable.",
+        "en": "My father is kind."
+      },
+      {
+        "who": "Emma",
+        "es": "Mi tía está aquí.",
+        "en": "My aunt is here."
+      },
+      {
+        "who": "Daniel",
+        "es": "Somos una familia.",
+        "en": "We are a family."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "My mother is kind.",
+        "answer": "Mi madre es amable.",
+        "accepted": []
+      },
+      {
+        "en": "My father is at home.",
+        "answer": "Mi padre está en casa.",
+        "accepted": []
+      },
+      {
+        "en": "My brother is young.",
+        "answer": "Mi hermano es joven.",
+        "accepted": []
+      },
+      {
+        "en": "My sister is a doctor.",
+        "answer": "Mi hermana es doctora.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt is happy.",
+        "answer": "Mi tía está feliz.",
+        "accepted": []
+      },
+      {
+        "en": "My uncle is a teacher.",
+        "answer": "Mi tío es maestro.",
+        "accepted": []
+      },
+      {
+        "en": "My grandparents are here.",
+        "answer": "Mis abuelos están aquí.",
+        "accepted": []
+      },
+      {
+        "en": "She is my cousin.",
+        "answer": "Ella es mi prima.",
+        "accepted": []
+      },
+      {
+        "en": "We are a family.",
+        "answer": "Somos una familia.",
+        "accepted": []
+      },
+      {
+        "en": "My son is tired.",
+        "answer": "Mi hijo está cansado.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 2 · People and objects",
+    "spanishTitle": "Mi familia"
+  },
+  {
+    "id": 7,
+    "name": "Un, una, el and la",
+    "unit": "People and objects",
+    "goal": "Choose masculine and feminine indefinite and definite articles.",
+    "rule": "Spanish nouns have grammatical gender: un libro, una manzana, el libro, la puerta. Articles agree with the noun.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Un libro",
+        "en": "A book"
+      },
+      {
+        "es": "Una manzana",
+        "en": "An apple"
+      },
+      {
+        "es": "La casa",
+        "en": "The house"
+      },
+      {
+        "es": "Un maestro",
+        "en": "A teacher"
+      },
+      {
+        "es": "Una naranja",
+        "en": "An orange"
+      },
+      {
+        "es": "La puerta",
+        "en": "The door"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Esto es un libro.",
+        "en": "This is a book."
+      },
+      {
+        "who": "Daniel",
+        "es": "Eso es una manzana.",
+        "en": "That is an apple."
+      },
+      {
+        "who": "Emma",
+        "es": "El libro es azul.",
+        "en": "The book is blue."
+      },
+      {
+        "who": "Daniel",
+        "es": "La puerta está abierta.",
+        "en": "The door is open."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "This is a book.",
+        "answer": "Esto es un libro.",
+        "accepted": []
+      },
+      {
+        "en": "She is a teacher.",
+        "answer": "Ella es una maestra.",
+        "accepted": []
+      },
+      {
+        "en": "I want an apple.",
+        "answer": "Quiero una manzana.",
+        "accepted": []
+      },
+      {
+        "en": "The house is big.",
+        "answer": "La casa es grande.",
+        "accepted": []
+      },
+      {
+        "en": "He has an orange.",
+        "answer": "Él tiene una naranja.",
+        "accepted": []
+      },
+      {
+        "en": "The door is closed.",
+        "answer": "La puerta está cerrada.",
+        "accepted": []
+      },
+      {
+        "en": "I need a pencil.",
+        "answer": "Necesito un lápiz.",
+        "accepted": []
+      },
+      {
+        "en": "The car is red.",
+        "answer": "El carro es rojo.",
+        "accepted": []
+      },
+      {
+        "en": "It is an animal.",
+        "answer": "Es un animal.",
+        "accepted": []
+      },
+      {
+        "en": "I have an idea.",
+        "answer": "Tengo una idea.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 2 · People and objects",
+    "spanishTitle": "Artículos en español"
+  },
+  {
+    "id": 8,
+    "name": "Possessives in Spanish",
+    "unit": "People and objects",
+    "goal": "Talk about things that belong to you, friends and relatives.",
+    "rule": "Mi, tu, su and nuestro/nuestra express possession. Nuestro changes to nuestra before a feminine singular noun.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Mi",
+        "en": "My"
+      },
+      {
+        "es": "Tu",
+        "en": "Your"
+      },
+      {
+        "es": "Su (de él)",
+        "en": "His"
+      },
+      {
+        "es": "Su (de ella)",
+        "en": "Her"
+      },
+      {
+        "es": "Nuestro",
+        "en": "Our"
+      },
+      {
+        "es": "Su (de ellos)",
+        "en": "Their"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Esta es mi bolsa.",
+        "en": "This is my bag."
+      },
+      {
+        "who": "Daniel",
+        "es": "Tu libro está aquí.",
+        "en": "Your book is here."
+      },
+      {
+        "who": "Emma",
+        "es": "Nuestra casa es pequeña.",
+        "en": "Our house is small."
+      },
+      {
+        "who": "Daniel",
+        "es": "Su carro es azul.",
+        "en": "Their car is blue."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "This is my book.",
+        "answer": "Este es mi libro.",
+        "accepted": []
+      },
+      {
+        "en": "Your backpack is blue.",
+        "answer": "Tu mochila es azul.",
+        "accepted": []
+      },
+      {
+        "en": "His father is here.",
+        "answer": "Su padre está aquí.",
+        "accepted": []
+      },
+      {
+        "en": "Her mother is a teacher.",
+        "answer": "La madre de ella es maestra.",
+        "accepted": []
+      },
+      {
+        "en": "Our house is small.",
+        "answer": "Nuestra casa es pequeña.",
+        "accepted": []
+      },
+      {
+        "en": "Their dog is big.",
+        "answer": "Su perro es grande.",
+        "accepted": []
+      },
+      {
+        "en": "My cup is clean.",
+        "answer": "Mi taza está limpia.",
+        "accepted": []
+      },
+      {
+        "en": "Your sister is kind.",
+        "answer": "Tu hermana es amable.",
+        "accepted": []
+      },
+      {
+        "en": "Our family is happy.",
+        "answer": "Nuestra familia es feliz.",
+        "accepted": []
+      },
+      {
+        "en": "His car is new.",
+        "answer": "El carro de él es nuevo.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 2 · People and objects",
+    "spanishTitle": "Posesivos"
+  },
+  {
+    "id": 9,
+    "name": "Singular and plural",
+    "unit": "People and objects",
+    "goal": "Use Spanish singular and plural forms correctly.",
+    "rule": "Many nouns add -s after a vowel and -es after a consonant: libro → libros; papel → papeles. Articles and adjectives also agree in number.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Un libro",
+        "en": "One book"
+      },
+      {
+        "es": "Dos libros",
+        "en": "Two books"
+      },
+      {
+        "es": "Un niño",
+        "en": "One child"
+      },
+      {
+        "es": "Dos niños",
+        "en": "Two children"
+      },
+      {
+        "es": "Una caja",
+        "en": "One box"
+      },
+      {
+        "es": "Tres cajas",
+        "en": "Three boxes"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Tengo dos libros.",
+        "en": "I have two books."
+      },
+      {
+        "who": "Daniel",
+        "es": "Hay tres cajas.",
+        "en": "There are three boxes."
+      },
+      {
+        "who": "Emma",
+        "es": "Los niños están aquí.",
+        "en": "The children are here."
+      },
+      {
+        "who": "Daniel",
+        "es": "Las manzanas son rojas.",
+        "en": "The apples are red."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I have two books.",
+        "answer": "Tengo dos libros.",
+        "accepted": []
+      },
+      {
+        "en": "There are three boxes.",
+        "answer": "Hay tres cajas.",
+        "accepted": []
+      },
+      {
+        "en": "The children are happy.",
+        "answer": "Los niños son felices.",
+        "accepted": []
+      },
+      {
+        "en": "The apples are red.",
+        "answer": "Las manzanas son rojas.",
+        "accepted": []
+      },
+      {
+        "en": "I see four dogs.",
+        "answer": "Veo cuatro perros.",
+        "accepted": []
+      },
+      {
+        "en": "They have five chairs.",
+        "answer": "Ellas tienen cinco sillas.",
+        "accepted": []
+      },
+      {
+        "en": "The men are here.",
+        "answer": "Los hombres están aquí.",
+        "accepted": []
+      },
+      {
+        "en": "Two women are doctors.",
+        "answer": "Dos mujeres son doctoras.",
+        "accepted": []
+      },
+      {
+        "en": "I need six pencils.",
+        "answer": "Necesito seis lápices.",
+        "accepted": []
+      },
+      {
+        "en": "The glasses are clean.",
+        "answer": "Los vasos están limpios.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 2 · People and objects",
+    "spanishTitle": "Singular y plural"
+  },
+  {
+    "id": 10,
+    "name": "Este, esta, ese and esa",
+    "unit": "People and objects",
+    "goal": "Describe objects near you and farther away.",
+    "rule": "Este/esta mean “this”; ese/esa mean “that.” Masculine and feminine forms depend on the noun; estos/estas and esos/esas are plural.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Este o esta",
+        "en": "This"
+      },
+      {
+        "es": "Ese o aquella",
+        "en": "That"
+      },
+      {
+        "es": "Estos o estas",
+        "en": "These"
+      },
+      {
+        "es": "Esos o aquellas",
+        "en": "Those"
+      },
+      {
+        "es": "Aquí",
+        "en": "Here"
+      },
+      {
+        "es": "Allí",
+        "en": "There"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Esta es mi silla.",
+        "en": "This is my chair."
+      },
+      {
+        "who": "Daniel",
+        "es": "Esa es tu mesa.",
+        "en": "That is your table."
+      },
+      {
+        "who": "Emma",
+        "es": "Estos son mis libros.",
+        "en": "These are my books."
+      },
+      {
+        "who": "Daniel",
+        "es": "Esos son sus zapatos.",
+        "en": "Those are their shoes."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "This is my chair.",
+        "answer": "Esta es mi silla.",
+        "accepted": []
+      },
+      {
+        "en": "That is your table.",
+        "answer": "Esa es tu mesa.",
+        "accepted": []
+      },
+      {
+        "en": "These are my books.",
+        "answer": "Estos son mis libros.",
+        "accepted": []
+      },
+      {
+        "en": "Those are your shoes.",
+        "answer": "Esos son tus zapatos.",
+        "accepted": []
+      },
+      {
+        "en": "This dog is small.",
+        "answer": "Este perro es pequeño.",
+        "accepted": []
+      },
+      {
+        "en": "That house is beautiful.",
+        "answer": "Aquella casa es bonita.",
+        "accepted": []
+      },
+      {
+        "en": "These apples are green.",
+        "answer": "Estas manzanas son verdes.",
+        "accepted": []
+      },
+      {
+        "en": "Those windows are open.",
+        "answer": "Esas ventanas están abiertas.",
+        "accepted": []
+      },
+      {
+        "en": "This is my brother.",
+        "answer": "Este es mi hermano.",
+        "accepted": []
+      },
+      {
+        "en": "Those cars are new.",
+        "answer": "Aquellos carros son nuevos.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 2 · People and objects",
+    "spanishTitle": "Demostrativos"
+  },
+  {
+    "id": 11,
+    "name": "Present tense: I, you, we, they",
+    "unit": "Routines and habits",
+    "goal": "Build common present-tense statements with several subjects.",
+    "rule": "Spanish present-tense endings change by person: yo leo, nosotros cocinamos, ellos estudian. Learn verbs as complete patterns, not as English word-for-word swaps.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Leer",
+        "en": "Read"
+      },
+      {
+        "es": "Trabajar",
+        "en": "Work"
+      },
+      {
+        "es": "Cocinar",
+        "en": "Cook"
+      },
+      {
+        "es": "Estudiar",
+        "en": "Study"
+      },
+      {
+        "es": "Jugar",
+        "en": "Play"
+      },
+      {
+        "es": "Beber",
+        "en": "Drink"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Leo todos los días.",
+        "en": "I read every day."
+      },
+      {
+        "who": "Daniel",
+        "es": "Cocinamos en casa.",
+        "en": "We cook at home."
+      },
+      {
+        "who": "Emma",
+        "es": "Ellos estudian inglés.",
+        "en": "They study English."
+      },
+      {
+        "who": "Daniel",
+        "es": "Bebo agua.",
+        "en": "I drink water."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I read at night.",
+        "answer": "Yo leo por la noche.",
+        "accepted": []
+      },
+      {
+        "en": "We cook at home.",
+        "answer": "Nosotros cocinamos en casa.",
+        "accepted": []
+      },
+      {
+        "en": "They study English.",
+        "answer": "Ellos estudian inglés.",
+        "accepted": []
+      },
+      {
+        "en": "You work on Mondays.",
+        "answer": "Tú trabajas los lunes.",
+        "accepted": []
+      },
+      {
+        "en": "I drink water.",
+        "answer": "Yo bebo agua.",
+        "accepted": []
+      },
+      {
+        "en": "My cousins play soccer.",
+        "answer": "Mis primos juegan fútbol.",
+        "accepted": []
+      },
+      {
+        "en": "We visit my aunt.",
+        "answer": "Nosotros visitamos a mi tía.",
+        "accepted": []
+      },
+      {
+        "en": "They sing at church.",
+        "answer": "Ellas cantan en la iglesia.",
+        "accepted": []
+      },
+      {
+        "en": "I walk in the morning.",
+        "answer": "Yo camino por la mañana.",
+        "accepted": []
+      },
+      {
+        "en": "You speak English.",
+        "answer": "Ustedes hablan inglés.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 3 · Routines and habits",
+    "spanishTitle": "Presente: yo, tú, nosotros, ellos"
+  },
+  {
+    "id": 12,
+    "name": "Present tense: he, she, it",
+    "unit": "Routines and habits",
+    "goal": "Describe what he or she usually does.",
+    "rule": "For él or ella, -ar verbs often end in -a (trabaja), while -er and -ir verbs often end in -e (lee, vive). Learn irregular forms separately.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Él lee",
+        "en": "He reads"
+      },
+      {
+        "es": "Ella trabaja",
+        "en": "She works"
+      },
+      {
+        "es": "Él va",
+        "en": "He goes"
+      },
+      {
+        "es": "Ella mira",
+        "en": "She watches"
+      },
+      {
+        "es": "Llueve",
+        "en": "It rains"
+      },
+      {
+        "es": "Él estudia",
+        "en": "He studies"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Mi tía trabaja hoy.",
+        "en": "My aunt works today."
+      },
+      {
+        "who": "Daniel",
+        "es": "Él lee de noche.",
+        "en": "He reads at night."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella estudia inglés.",
+        "en": "She studies English."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi tío cocina bien.",
+        "en": "My uncle cooks well."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "My aunt works today.",
+        "answer": "Mi tía trabaja hoy.",
+        "accepted": []
+      },
+      {
+        "en": "He reads at night.",
+        "answer": "Él lee de noche.",
+        "accepted": []
+      },
+      {
+        "en": "She studies English.",
+        "answer": "Ella estudia inglés.",
+        "accepted": []
+      },
+      {
+        "en": "My uncle cooks well.",
+        "answer": "Mi tío cocina bien.",
+        "accepted": []
+      },
+      {
+        "en": "My sister goes to school.",
+        "answer": "Mi hermana va a la escuela.",
+        "accepted": []
+      },
+      {
+        "en": "The dog sleeps here.",
+        "answer": "El perro duerme aquí.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin watches TV.",
+        "answer": "Mi primo ve televisión.",
+        "accepted": []
+      },
+      {
+        "en": "She drinks tea.",
+        "answer": "Ella bebe té.",
+        "accepted": []
+      },
+      {
+        "en": "He plays basketball.",
+        "answer": "Él juega baloncesto.",
+        "accepted": []
+      },
+      {
+        "en": "My mother sings at church.",
+        "answer": "Mi madre canta en la iglesia.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 3 · Routines and habits",
+    "spanishTitle": "Presente: él y ella"
+  },
+  {
+    "id": 13,
+    "name": "Making negative sentences",
+    "unit": "Routines and habits",
+    "goal": "Make everyday negative sentences.",
+    "rule": "Spanish does not need a separate do/does helper to make negatives. Put no before the conjugated verb: no bebo café, él no trabaja.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Yo no",
+        "en": "I don't"
+      },
+      {
+        "es": "Ella no",
+        "en": "She doesn't"
+      },
+      {
+        "es": "Ellos no",
+        "en": "They don't"
+      },
+      {
+        "es": "Él no",
+        "en": "He doesn't"
+      },
+      {
+        "es": "Trabajar",
+        "en": "Work"
+      },
+      {
+        "es": "Gustar",
+        "en": "Like"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "No bebo café.",
+        "en": "I don't drink coffee."
+      },
+      {
+        "who": "Daniel",
+        "es": "Él no trabaja el domingo.",
+        "en": "He doesn't work on Sunday."
+      },
+      {
+        "who": "Emma",
+        "es": "Ellos no viven aquí.",
+        "en": "They don't live here."
+      },
+      {
+        "who": "Daniel",
+        "es": "A ella no le gusta el té.",
+        "en": "She doesn't like tea."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I don't drink coffee.",
+        "answer": "No bebo café.",
+        "accepted": []
+      },
+      {
+        "en": "He doesn't work on Sunday.",
+        "answer": "Él no trabaja el domingo.",
+        "accepted": []
+      },
+      {
+        "en": "They don't live here.",
+        "answer": "Ellos no viven aquí.",
+        "accepted": []
+      },
+      {
+        "en": "She doesn't like tea.",
+        "answer": "A ella no le gusta el té.",
+        "accepted": []
+      },
+      {
+        "en": "We don't study on Saturdays.",
+        "answer": "No estudiamos los sábados.",
+        "accepted": []
+      },
+      {
+        "en": "My sister doesn't drive.",
+        "answer": "Mi hermana no conduce.",
+        "accepted": []
+      },
+      {
+        "en": "I don't play tennis.",
+        "answer": "No juego tenis.",
+        "accepted": []
+      },
+      {
+        "en": "She doesn't eat fish.",
+        "answer": "Ella no come pescado.",
+        "accepted": []
+      },
+      {
+        "en": "My brother doesn't speak French.",
+        "answer": "Mi hermano no habla francés.",
+        "accepted": []
+      },
+      {
+        "en": "We don't watch TV.",
+        "answer": "Nosotros no miramos televisión.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 3 · Routines and habits",
+    "spanishTitle": "Oraciones negativas"
+  },
+  {
+    "id": 14,
+    "name": "Asking questions in Spanish",
+    "unit": "Routines and habits",
+    "goal": "Form simple questions with the correct punctuation.",
+    "rule": "Use opening and closing question marks: ¿Estudias español? The verb usually remains conjugated; Spanish does not require English-style do/does.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "¿Tú...?",
+        "en": "Do you...?"
+      },
+      {
+        "es": "¿Él...?",
+        "en": "Does he...?"
+      },
+      {
+        "es": "¿Ellos...?",
+        "en": "Do they...?"
+      },
+      {
+        "es": "¿Dónde...?",
+        "en": "Where do...?"
+      },
+      {
+        "es": "¿Cuándo...?",
+        "en": "When does...?"
+      },
+      {
+        "es": "Sí",
+        "en": "Yes, I do."
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Estudias inglés?",
+        "en": "Do you study English?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Sí, estudio.",
+        "en": "Yes, I do."
+      },
+      {
+        "who": "Emma",
+        "es": "¿Tu hermana cocina?",
+        "en": "Does your sister cook?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella cocina todos los días.",
+        "en": "She cooks every day."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Do you study English?",
+        "answer": "¿Estudias inglés?",
+        "accepted": []
+      },
+      {
+        "en": "Does your sister cook?",
+        "answer": "¿Tu hermana cocina?",
+        "accepted": []
+      },
+      {
+        "en": "Do they live here?",
+        "answer": "¿Ellos viven aquí?",
+        "accepted": []
+      },
+      {
+        "en": "Does he read the Bible?",
+        "answer": "¿Él lee la Biblia?",
+        "accepted": []
+      },
+      {
+        "en": "Do you work on Tuesdays?",
+        "answer": "¿Ustedes trabajan los martes?",
+        "accepted": []
+      },
+      {
+        "en": "When does your cousin study?",
+        "answer": "¿Cuándo estudia tu primo?",
+        "accepted": []
+      },
+      {
+        "en": "Where does your mother work?",
+        "answer": "¿Dónde trabaja tu madre?",
+        "accepted": []
+      },
+      {
+        "en": "Do you like rice?",
+        "answer": "¿Te gusta el arroz?",
+        "accepted": []
+      },
+      {
+        "en": "Does she drink milk?",
+        "answer": "¿Ella bebe leche?",
+        "accepted": []
+      },
+      {
+        "en": "Do your friends play soccer?",
+        "answer": "¿Tus amigos juegan fútbol?",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 3 · Routines and habits",
+    "spanishTitle": "Preguntas en español"
+  },
+  {
+    "id": 15,
+    "name": "Adverbs of frequency",
+    "unit": "Routines and habits",
+    "goal": "Say how often something happens.",
+    "rule": "Siempre = always; normalmente = usually; a veces = sometimes; nunca = never. Word order can vary: siempre leo / leo siempre.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Siempre",
+        "en": "Always"
+      },
+      {
+        "es": "Usualmente",
+        "en": "Usually"
+      },
+      {
+        "es": "A menudo",
+        "en": "Often"
+      },
+      {
+        "es": "A veces",
+        "en": "Sometimes"
+      },
+      {
+        "es": "Rara vez",
+        "en": "Rarely"
+      },
+      {
+        "es": "Nunca",
+        "en": "Never"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Siempre leo de noche.",
+        "en": "I always read at night."
+      },
+      {
+        "who": "Daniel",
+        "es": "Normalmente trabaja el lunes.",
+        "en": "He usually works on Monday."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella a veces cocina arroz.",
+        "en": "She sometimes cooks rice."
+      },
+      {
+        "who": "Daniel",
+        "es": "Nunca llegamos tarde.",
+        "en": "We never arrive late."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I always read in the morning.",
+        "answer": "Siempre leo por la mañana.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt usually cooks rice.",
+        "answer": "Mi tía usualmente cocina arroz.",
+        "accepted": []
+      },
+      {
+        "en": "My brothers often play soccer.",
+        "answer": "Mis hermanos a menudo juegan fútbol.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin sometimes drinks juice.",
+        "answer": "Mi primo a veces bebe jugo.",
+        "accepted": []
+      },
+      {
+        "en": "My sister rarely arrives late.",
+        "answer": "Mi hermana rara vez llega tarde.",
+        "accepted": []
+      },
+      {
+        "en": "We never work on Sundays.",
+        "answer": "Nosotros nunca trabajamos los domingos.",
+        "accepted": []
+      },
+      {
+        "en": "She is always happy.",
+        "answer": "Ella siempre está feliz.",
+        "accepted": []
+      },
+      {
+        "en": "My father is usually busy.",
+        "answer": "Mi padre usualmente está ocupado.",
+        "accepted": []
+      },
+      {
+        "en": "How often do you study English?",
+        "answer": "¿Con qué frecuencia estudias inglés?",
+        "accepted": []
+      },
+      {
+        "en": "He doesn't usually work on Saturday.",
+        "answer": "Él no trabaja usualmente el sábado.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 3 · Routines and habits",
+    "spanishTitle": "Frecuencia"
+  },
+  {
+    "id": 16,
+    "name": "Days, months and dates",
+    "unit": "Time and schedules",
+    "goal": "Say days, months, dates and birthdays.",
+    "rule": "Days and months are normally lowercase in Spanish: lunes, viernes, junio, diciembre. Use en for a month: en junio.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Lunes",
+        "en": "Monday"
+      },
+      {
+        "es": "Miércoles",
+        "en": "Wednesday"
+      },
+      {
+        "es": "Viernes",
+        "en": "Friday"
+      },
+      {
+        "es": "Enero",
+        "en": "January"
+      },
+      {
+        "es": "Junio",
+        "en": "June"
+      },
+      {
+        "es": "Diciembre",
+        "en": "December"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Hoy es lunes.",
+        "en": "Today is Monday."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi cumpleaños es en junio.",
+        "en": "My birthday is in June."
+      },
+      {
+        "who": "Emma",
+        "es": "Estudiamos el viernes.",
+        "en": "We study on Friday."
+      },
+      {
+        "who": "Daniel",
+        "es": "Diciembre es mi mes favorito.",
+        "en": "December is my favorite month."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Today is Monday.",
+        "answer": "Hoy es lunes.",
+        "accepted": []
+      },
+      {
+        "en": "Tomorrow is Tuesday.",
+        "answer": "Mañana es martes.",
+        "accepted": []
+      },
+      {
+        "en": "My birthday is in June.",
+        "answer": "Mi cumpleaños es en junio.",
+        "accepted": []
+      },
+      {
+        "en": "We study on Friday.",
+        "answer": "Estudiamos el viernes.",
+        "accepted": []
+      },
+      {
+        "en": "December is my favorite month.",
+        "answer": "Diciembre es mi mes favorito.",
+        "accepted": []
+      },
+      {
+        "en": "I work on Wednesdays.",
+        "answer": "Trabajo los miércoles.",
+        "accepted": []
+      },
+      {
+        "en": "She travels in January.",
+        "answer": "Ella viaja en enero.",
+        "accepted": []
+      },
+      {
+        "en": "We rest on Sundays.",
+        "answer": "Nosotros descansamos los domingos.",
+        "accepted": []
+      },
+      {
+        "en": "The meeting is on Thursday.",
+        "answer": "La reunión es el jueves.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin arrives in August.",
+        "answer": "Mi primo llega en agosto.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 4 · Time and schedules",
+    "spanishTitle": "Días, meses y fechas"
+  },
+  {
+    "id": 17,
+    "name": "Telling time",
+    "unit": "Time and schedules",
+    "goal": "Ask for the time and give schedules.",
+    "rule": "Use es la una for one o’clock and son las... for other hours: son las siete. For scheduled times use a las ocho.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      },
+      {
+        "es": "Las siete en punto",
+        "en": "Seven o'clock"
+      },
+      {
+        "es": "Ocho y media",
+        "en": "Half past eight"
+      },
+      {
+        "es": "Al mediodía",
+        "en": "At noon"
+      },
+      {
+        "es": "A medianoche",
+        "en": "At midnight"
+      },
+      {
+        "es": "Temprano",
+        "en": "Early"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Qué hora es?",
+        "en": "What time is it?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Son las siete.",
+        "en": "It is seven o'clock."
+      },
+      {
+        "who": "Emma",
+        "es": "Salgo a las ocho.",
+        "en": "I leave at eight."
+      },
+      {
+        "who": "Daniel",
+        "es": "Nos vemos al mediodía.",
+        "en": "We meet at noon."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "What time is it?",
+        "answer": "¿Qué hora es?",
+        "accepted": []
+      },
+      {
+        "en": "It is seven o'clock.",
+        "answer": "Son las siete en punto.",
+        "accepted": []
+      },
+      {
+        "en": "It is half past eight.",
+        "answer": "Son las ocho y media.",
+        "accepted": []
+      },
+      {
+        "en": "I leave at nine.",
+        "answer": "Salgo a las nueve.",
+        "accepted": []
+      },
+      {
+        "en": "We meet at noon.",
+        "answer": "Nos vemos al mediodía.",
+        "accepted": []
+      },
+      {
+        "en": "The class starts at six.",
+        "answer": "La clase empieza a las seis.",
+        "accepted": []
+      },
+      {
+        "en": "I wake up at five.",
+        "answer": "Me despierto a las cinco.",
+        "accepted": []
+      },
+      {
+        "en": "The store opens at ten.",
+        "answer": "La tienda abre a las diez.",
+        "accepted": []
+      },
+      {
+        "en": "Dinner is at seven.",
+        "answer": "La cena es a las siete.",
+        "accepted": []
+      },
+      {
+        "en": "She arrives at midnight.",
+        "answer": "Ella llega a medianoche.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 4 · Time and schedules",
+    "spanishTitle": "Decir la hora"
+  },
+  {
+    "id": 18,
+    "name": "Daily routines",
+    "unit": "Time and schedules",
+    "goal": "Describe everyday routines, including reflexive verbs.",
+    "rule": "Many daily actions are reflexive: me despierto (I wake up); nos acostamos (we go to bed). The pronoun agrees with the person.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Despertarse",
+        "en": "Wake up"
+      },
+      {
+        "es": "Vestirse",
+        "en": "Get dressed"
+      },
+      {
+        "es": "Desayunar",
+        "en": "Have breakfast"
+      },
+      {
+        "es": "Ir al trabajo",
+        "en": "Go to work"
+      },
+      {
+        "es": "Almorzar",
+        "en": "Have lunch"
+      },
+      {
+        "es": "Acostarse",
+        "en": "Go to bed"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Me despierto temprano.",
+        "en": "I wake up early."
+      },
+      {
+        "who": "Daniel",
+        "es": "Desayuno a las siete.",
+        "en": "I have breakfast at seven."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella va al trabajo.",
+        "en": "She goes to work."
+      },
+      {
+        "who": "Daniel",
+        "es": "Nos acostamos a las diez.",
+        "en": "We go to bed at ten."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I wake up early.",
+        "answer": "Me despierto temprano.",
+        "accepted": []
+      },
+      {
+        "en": "I have breakfast at seven.",
+        "answer": "Desayuno a las siete.",
+        "accepted": []
+      },
+      {
+        "en": "My brother gets dressed quickly.",
+        "answer": "Mi hermano se viste rápido.",
+        "accepted": []
+      },
+      {
+        "en": "She goes to work by bus.",
+        "answer": "Ella va al trabajo en autobús.",
+        "accepted": []
+      },
+      {
+        "en": "We have lunch at noon.",
+        "answer": "Almorzamos al mediodía.",
+        "accepted": []
+      },
+      {
+        "en": "I go to bed at ten.",
+        "answer": "Me acuesto a las diez.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt cleans the kitchen.",
+        "answer": "Mi tía limpia la cocina.",
+        "accepted": []
+      },
+      {
+        "en": "They have dinner together.",
+        "answer": "Ellos cenan juntos.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin takes a shower in the morning.",
+        "answer": "Mi primo toma una ducha por la mañana.",
+        "accepted": []
+      },
+      {
+        "en": "I read before bed.",
+        "answer": "Yo leo antes de dormir.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 4 · Time and schedules",
+    "spanishTitle": "Mi rutina diaria"
+  },
+  {
+    "id": 19,
+    "name": "Useful Spanish prepositions",
+    "unit": "Time and schedules",
+    "goal": "Use common prepositions for times and places.",
+    "rule": "A often marks a time or destination: a las ocho. En means “in/on/at” depending on context: en mayo, en la mesa. Prepositions rarely translate one-for-one.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "A las siete",
+        "en": "At seven"
+      },
+      {
+        "es": "El lunes",
+        "en": "On Monday"
+      },
+      {
+        "es": "En diciembre",
+        "en": "In December"
+      },
+      {
+        "es": "Por la mañana",
+        "en": "In the morning"
+      },
+      {
+        "es": "En casa",
+        "en": "At home"
+      },
+      {
+        "es": "Sobre la mesa",
+        "en": "On the table"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Nos vemos a las ocho.",
+        "en": "We meet at eight."
+      },
+      {
+        "who": "Daniel",
+        "es": "Trabajo el lunes.",
+        "en": "I work on Monday."
+      },
+      {
+        "who": "Emma",
+        "es": "Mi cumpleaños es en mayo.",
+        "en": "My birthday is in May."
+      },
+      {
+        "who": "Daniel",
+        "es": "Las llaves están sobre la mesa.",
+        "en": "The keys are on the table."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "We meet at eight.",
+        "answer": "Nos vemos a las ocho.",
+        "accepted": []
+      },
+      {
+        "en": "I work on Monday.",
+        "answer": "Trabajo el lunes.",
+        "accepted": []
+      },
+      {
+        "en": "My birthday is in May.",
+        "answer": "Mi cumpleaños es en mayo.",
+        "accepted": []
+      },
+      {
+        "en": "The keys are on the table.",
+        "answer": "Las llaves están sobre la mesa.",
+        "accepted": []
+      },
+      {
+        "en": "The dog is in the house.",
+        "answer": "El perro está en la casa.",
+        "accepted": []
+      },
+      {
+        "en": "She studies at night.",
+        "answer": "Ella estudia por la noche.",
+        "accepted": []
+      },
+      {
+        "en": "They arrive in September.",
+        "answer": "Llegan en septiembre.",
+        "accepted": []
+      },
+      {
+        "en": "The meeting is on Tuesday.",
+        "answer": "La reunión es el martes.",
+        "accepted": []
+      },
+      {
+        "en": "My father is at home.",
+        "answer": "Mi padre está en casa.",
+        "accepted": []
+      },
+      {
+        "en": "The picture is on the wall.",
+        "answer": "La foto está en la pared.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 4 · Time and schedules",
+    "spanishTitle": "Preposiciones"
+  },
+  {
+    "id": 20,
+    "name": "Using hay: there is / there are",
+    "unit": "Time and schedules",
+    "goal": "Say that things exist or are present.",
+    "rule": "Hay means “there is” AND “there are”: hay una mesa; hay dos ventanas. It does not change with singular versus plural.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Hay (singular)",
+        "en": "There is"
+      },
+      {
+        "es": "Hay (plural)",
+        "en": "There are"
+      },
+      {
+        "es": "Una ventana",
+        "en": "A window"
+      },
+      {
+        "es": "Dos puertas",
+        "en": "Two doors"
+      },
+      {
+        "es": "Un jardín",
+        "en": "A garden"
+      },
+      {
+        "es": "Muchas sillas",
+        "en": "Many chairs"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Hay una mesa.",
+        "en": "There is a table."
+      },
+      {
+        "who": "Daniel",
+        "es": "Hay dos ventanas.",
+        "en": "There are two windows."
+      },
+      {
+        "who": "Emma",
+        "es": "Hay un jardín.",
+        "en": "There is a garden."
+      },
+      {
+        "who": "Daniel",
+        "es": "Hay tres sillas.",
+        "en": "There are three chairs."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "There is a table.",
+        "answer": "Hay una mesa.",
+        "accepted": []
+      },
+      {
+        "en": "There are two windows.",
+        "answer": "Hay dos ventanas.",
+        "accepted": []
+      },
+      {
+        "en": "There is a garden.",
+        "answer": "Hay un jardín.",
+        "accepted": []
+      },
+      {
+        "en": "There are three chairs.",
+        "answer": "Hay tres sillas.",
+        "accepted": []
+      },
+      {
+        "en": "There is a school here.",
+        "answer": "Hay una escuela aquí.",
+        "accepted": []
+      },
+      {
+        "en": "There are five books on the table.",
+        "answer": "Hay cinco libros en la mesa.",
+        "accepted": []
+      },
+      {
+        "en": "There is a refrigerator in the kitchen.",
+        "answer": "Hay una nevera en la cocina.",
+        "accepted": []
+      },
+      {
+        "en": "There are two lamps in the bedroom.",
+        "answer": "Hay dos lámparas en la habitación.",
+        "accepted": []
+      },
+      {
+        "en": "There is a dog in the yard.",
+        "answer": "Hay un perro en el patio.",
+        "accepted": []
+      },
+      {
+        "en": "There are many people in the store.",
+        "answer": "Hay muchas personas en la tienda.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 4 · Time and schedules",
+    "spanishTitle": "Hay"
+  },
+  {
+    "id": 21,
+    "name": "Rooms of the home",
+    "unit": "Home and community",
+    "goal": "Name the rooms of a home.",
+    "rule": "Use el/la for rooms: la cocina, el baño. Estar locates a room: el baño está arriba. Articles depend on each noun’s gender.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Cocina",
+        "en": "Kitchen"
+      },
+      {
+        "es": "Baño",
+        "en": "Bathroom"
+      },
+      {
+        "es": "Dormitorio",
+        "en": "Bedroom"
+      },
+      {
+        "es": "Sala",
+        "en": "Living room"
+      },
+      {
+        "es": "Comedor",
+        "en": "Dining room"
+      },
+      {
+        "es": "Patio",
+        "en": "Yard"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "La cocina está limpia.",
+        "en": "The kitchen is clean."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi habitación está arriba.",
+        "en": "My bedroom is upstairs."
+      },
+      {
+        "who": "Emma",
+        "es": "El baño es pequeño.",
+        "en": "The bathroom is small."
+      },
+      {
+        "who": "Daniel",
+        "es": "Comemos en el comedor.",
+        "en": "We eat in the dining room."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The kitchen is clean.",
+        "answer": "La cocina está limpia.",
+        "accepted": []
+      },
+      {
+        "en": "My bedroom is upstairs.",
+        "answer": "Mi habitación está arriba.",
+        "accepted": []
+      },
+      {
+        "en": "The bathroom is small.",
+        "answer": "El baño es pequeño.",
+        "accepted": []
+      },
+      {
+        "en": "We eat in the dining room.",
+        "answer": "Comemos en el comedor.",
+        "accepted": []
+      },
+      {
+        "en": "The dog is in the yard.",
+        "answer": "El perro está en el patio.",
+        "accepted": []
+      },
+      {
+        "en": "My sister is in the living room.",
+        "answer": "Mi hermana está en la sala.",
+        "accepted": []
+      },
+      {
+        "en": "There is a window in the bedroom.",
+        "answer": "Hay una ventana en el dormitorio.",
+        "accepted": []
+      },
+      {
+        "en": "The house has two bathrooms.",
+        "answer": "La casa tiene dos baños.",
+        "accepted": []
+      },
+      {
+        "en": "My uncle cleans the kitchen.",
+        "answer": "Mi tío limpia la cocina.",
+        "accepted": []
+      },
+      {
+        "en": "The children play in the yard.",
+        "answer": "Los niños juegan en el patio.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 5 · Home and community",
+    "spanishTitle": "Las habitaciones"
+  },
+  {
+    "id": 22,
+    "name": "Furniture and everyday objects",
+    "unit": "Home and community",
+    "goal": "Talk about furniture and familiar objects.",
+    "rule": "Furniture nouns have genders: la silla, la lámpara, la cama, el sofá. Adjectives may change: la silla azul; el sofá nuevo.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Silla",
+        "en": "Chair"
+      },
+      {
+        "es": "Mesa",
+        "en": "Table"
+      },
+      {
+        "es": "Cama",
+        "en": "Bed"
+      },
+      {
+        "es": "Sofá",
+        "en": "Sofa"
+      },
+      {
+        "es": "Lámpara",
+        "en": "Lamp"
+      },
+      {
+        "es": "Nevera",
+        "en": "Refrigerator"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "La silla es azul.",
+        "en": "The chair is blue."
+      },
+      {
+        "who": "Daniel",
+        "es": "Aquí hay una lámpara.",
+        "en": "There is a lamp here."
+      },
+      {
+        "who": "Emma",
+        "es": "La cama es cómoda.",
+        "en": "The bed is comfortable."
+      },
+      {
+        "who": "Daniel",
+        "es": "Nuestro sofá es nuevo.",
+        "en": "Our sofa is new."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The chair is blue.",
+        "answer": "La silla es azul.",
+        "accepted": []
+      },
+      {
+        "en": "There is a lamp here.",
+        "answer": "Aquí hay una lámpara.",
+        "accepted": []
+      },
+      {
+        "en": "The bed is comfortable.",
+        "answer": "La cama es cómoda.",
+        "accepted": []
+      },
+      {
+        "en": "Our sofa is new.",
+        "answer": "Nuestro sofá es nuevo.",
+        "accepted": []
+      },
+      {
+        "en": "The table is made of wood.",
+        "answer": "La mesa es de madera.",
+        "accepted": []
+      },
+      {
+        "en": "I have a big refrigerator.",
+        "answer": "Tengo una nevera grande.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin buys a chair.",
+        "answer": "Mi primo compra una silla.",
+        "accepted": []
+      },
+      {
+        "en": "The lamps are on.",
+        "answer": "Las lámparas están encendidas.",
+        "accepted": []
+      },
+      {
+        "en": "There is a mirror in the bathroom.",
+        "answer": "Hay un espejo en el baño.",
+        "accepted": []
+      },
+      {
+        "en": "The desk is clean.",
+        "answer": "El escritorio está limpio.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 5 · Home and community",
+    "spanishTitle": "Muebles"
+  },
+  {
+    "id": 23,
+    "name": "Describing location",
+    "unit": "Home and community",
+    "goal": "Say where people and objects are.",
+    "rule": "Debajo de = under; al lado de = next to; detrás de = behind; frente a = across from/in front of. Use estar to describe location.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Debajo de",
+        "en": "Under"
+      },
+      {
+        "es": "Al lado de",
+        "en": "Next to"
+      },
+      {
+        "es": "Entre",
+        "en": "Between"
+      },
+      {
+        "es": "Detrás de",
+        "en": "Behind"
+      },
+      {
+        "es": "Delante de",
+        "en": "In front of"
+      },
+      {
+        "es": "Encima de",
+        "en": "Above"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "El gato está debajo de la mesa.",
+        "en": "The cat is under the table."
+      },
+      {
+        "who": "Daniel",
+        "es": "La lámpara está al lado de la cama.",
+        "en": "The lamp is next to the bed."
+      },
+      {
+        "who": "Emma",
+        "es": "La silla está detrás de la puerta.",
+        "en": "The chair is behind the door."
+      },
+      {
+        "who": "Daniel",
+        "es": "La tienda está frente al parque.",
+        "en": "The store is in front of the park."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The cat is under the table.",
+        "answer": "El gato está debajo de la mesa.",
+        "accepted": []
+      },
+      {
+        "en": "The lamp is next to the bed.",
+        "answer": "La lámpara está al lado de la cama.",
+        "accepted": []
+      },
+      {
+        "en": "The chair is behind the door.",
+        "answer": "La silla está detrás de la puerta.",
+        "accepted": []
+      },
+      {
+        "en": "The store is in front of the park.",
+        "answer": "La tienda está frente al parque.",
+        "accepted": []
+      },
+      {
+        "en": "The book is between the cups.",
+        "answer": "El libro está entre las tazas.",
+        "accepted": []
+      },
+      {
+        "en": "My bag is on the chair.",
+        "answer": "Mi bolso está sobre la silla.",
+        "accepted": []
+      },
+      {
+        "en": "The bicycle is behind the house.",
+        "answer": "La bicicleta está detrás de la casa.",
+        "accepted": []
+      },
+      {
+        "en": "The ball is under the bed.",
+        "answer": "La pelota está debajo de la cama.",
+        "accepted": []
+      },
+      {
+        "en": "The bank is next to the hospital.",
+        "answer": "El banco está al lado del hospital.",
+        "accepted": []
+      },
+      {
+        "en": "The picture is above the sofa.",
+        "answer": "La foto está encima del sofá.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 5 · Home and community",
+    "spanishTitle": "Ubicación"
+  },
+  {
+    "id": 24,
+    "name": "The verb tener",
+    "unit": "Home and community",
+    "goal": "Use tener to talk about possessions.",
+    "rule": "Tener changes form: tengo (I have), tienes (you have), tiene (he/she has), tenemos (we have). ¿Tienes un bolígrafo? asks about possession.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Yo tengo",
+        "en": "I have"
+      },
+      {
+        "es": "Ella tiene",
+        "en": "She has"
+      },
+      {
+        "es": "Él tiene",
+        "en": "He has"
+      },
+      {
+        "es": "Nosotros tenemos",
+        "en": "We have"
+      },
+      {
+        "es": "¿Tienes...?",
+        "en": "Do you have...?"
+      },
+      {
+        "es": "¿Ella tiene...?",
+        "en": "Does she have...?"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Tengo una bicicleta roja.",
+        "en": "I have a red bicycle."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi padre tiene un carro.",
+        "en": "My father has a car."
+      },
+      {
+        "who": "Emma",
+        "es": "Tenemos dos gatos.",
+        "en": "We have two cats."
+      },
+      {
+        "who": "Daniel",
+        "es": "¿Tienes un bolígrafo?",
+        "en": "Do you have a pen?"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I have a red bicycle.",
+        "answer": "Tengo una bicicleta roja.",
+        "accepted": []
+      },
+      {
+        "en": "My father has a car.",
+        "answer": "Mi padre tiene un carro.",
+        "accepted": []
+      },
+      {
+        "en": "We have two cats.",
+        "answer": "Tenemos dos gatos.",
+        "accepted": []
+      },
+      {
+        "en": "Do you have a pen?",
+        "answer": "¿Tienes un bolígrafo?",
+        "accepted": []
+      },
+      {
+        "en": "She has a new watch.",
+        "answer": "Ella tiene un reloj nuevo.",
+        "accepted": []
+      },
+      {
+        "en": "My uncles have a farm.",
+        "answer": "Mis tíos tienen una finca.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin doesn't have a dog.",
+        "answer": "Mi primo no tiene perro.",
+        "accepted": []
+      },
+      {
+        "en": "Does she have brothers?",
+        "answer": "¿Ella tiene hermanos?",
+        "accepted": []
+      },
+      {
+        "en": "I have three notebooks.",
+        "answer": "Tengo tres cuadernos.",
+        "accepted": []
+      },
+      {
+        "en": "We don't have a TV.",
+        "answer": "Nosotros no tenemos televisión.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 5 · Home and community",
+    "spanishTitle": "Tener"
+  },
+  {
+    "id": 25,
+    "name": "Adjectives and agreement",
+    "unit": "Home and community",
+    "goal": "Describe people, objects, and places with adjective agreement.",
+    "rule": "Adjectives normally agree with a noun in gender and number: una casa grande, un jardín bonito. Many adjectives usually follow the noun.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Alto",
+        "en": "Tall"
+      },
+      {
+        "es": "Bajo o corto",
+        "en": "Short"
+      },
+      {
+        "es": "Grande",
+        "en": "Big"
+      },
+      {
+        "es": "Pequeño",
+        "en": "Small"
+      },
+      {
+        "es": "Bonito",
+        "en": "Beautiful"
+      },
+      {
+        "es": "Amable",
+        "en": "Friendly"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Mi tía es amable.",
+        "en": "My aunt is friendly."
+      },
+      {
+        "who": "Daniel",
+        "es": "Esta es una casa grande.",
+        "en": "This is a big house."
+      },
+      {
+        "who": "Emma",
+        "es": "La habitación es pequeña.",
+        "en": "The room is small."
+      },
+      {
+        "who": "Daniel",
+        "es": "Él tiene un jardín bonito.",
+        "en": "He has a beautiful garden."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "My aunt is friendly.",
+        "answer": "Mi tía es amable.",
+        "accepted": []
+      },
+      {
+        "en": "This is a big house.",
+        "answer": "Esta es una casa grande.",
+        "accepted": []
+      },
+      {
+        "en": "The room is small.",
+        "answer": "La habitación es pequeña.",
+        "accepted": []
+      },
+      {
+        "en": "He has a beautiful garden.",
+        "answer": "Él tiene un jardín bonito.",
+        "accepted": []
+      },
+      {
+        "en": "My brother is tall.",
+        "answer": "Mi hermano es alto.",
+        "accepted": []
+      },
+      {
+        "en": "That dog is small.",
+        "answer": "Ese perro es pequeño.",
+        "accepted": []
+      },
+      {
+        "en": "The teacher is patient.",
+        "answer": "La maestra es paciente.",
+        "accepted": []
+      },
+      {
+        "en": "I have an old backpack.",
+        "answer": "Tengo una mochila vieja.",
+        "accepted": []
+      },
+      {
+        "en": "The food is hot.",
+        "answer": "La comida está caliente.",
+        "accepted": []
+      },
+      {
+        "en": "These flowers are beautiful.",
+        "answer": "Estas flores son bonitas.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 5 · Home and community",
+    "spanishTitle": "Adjetivos"
+  },
+  {
+    "id": 26,
+    "name": "Places in town",
+    "unit": "Everyday situations",
+    "goal": "Identify common places in a city.",
+    "rule": "Use está for location: el banco está cerca del parque. Al = a + el and del = de + el are common contractions.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "Banco",
+        "en": "Bank"
+      },
+      {
+        "es": "Hospital",
+        "en": "Hospital"
+      },
+      {
+        "es": "Escuela",
+        "en": "School"
+      },
+      {
+        "es": "Iglesia",
+        "en": "Church"
+      },
+      {
+        "es": "Supermercado",
+        "en": "Supermarket"
+      },
+      {
+        "es": "Parque",
+        "en": "Park"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "El banco está cerca del parque.",
+        "en": "The bank is near the park."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mi hermana está en el hospital.",
+        "en": "My sister is at the hospital."
+      },
+      {
+        "who": "Emma",
+        "es": "Vamos a la iglesia el domingo.",
+        "en": "We go to church on Sunday."
+      },
+      {
+        "who": "Daniel",
+        "es": "El supermercado está abierto.",
+        "en": "The supermarket is open."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "The bank is near the park.",
+        "answer": "El banco está cerca del parque.",
+        "accepted": []
+      },
+      {
+        "en": "My sister is at the hospital.",
+        "answer": "Mi hermana está en el hospital.",
+        "accepted": []
+      },
+      {
+        "en": "We go to church on Sunday.",
+        "answer": "Vamos a la iglesia el domingo.",
+        "accepted": []
+      },
+      {
+        "en": "The supermarket is open.",
+        "answer": "El supermercado está abierto.",
+        "accepted": []
+      },
+      {
+        "en": "The school is big.",
+        "answer": "La escuela es grande.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin works at the bank.",
+        "answer": "Mi primo trabaja en el banco.",
+        "accepted": []
+      },
+      {
+        "en": "The park is clean.",
+        "answer": "El parque está limpio.",
+        "accepted": []
+      },
+      {
+        "en": "There is a pharmacy here.",
+        "answer": "Hay una farmacia aquí.",
+        "accepted": []
+      },
+      {
+        "en": "My mother goes to the library.",
+        "answer": "Mi madre va a la biblioteca.",
+        "accepted": []
+      },
+      {
+        "en": "The restaurant is closed.",
+        "answer": "El restaurante está cerrado.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 6 · Everyday situations",
+    "spanishTitle": "Lugares de la ciudad"
+  },
+  {
+    "id": 27,
+    "name": "Asking for directions",
+    "unit": "Everyday situations",
+    "goal": "Ask for and follow simple directions.",
+    "rule": "¿Dónde está...? asks where something is. Sigue derecho = go straight; gira a la izquierda = turn left.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "Gira a la izquierda",
+        "en": "Turn left"
+      },
+      {
+        "es": "Gira a la derecha",
+        "en": "Turn right"
+      },
+      {
+        "es": "Sigue derecho",
+        "en": "Go straight"
+      },
+      {
+        "es": "¿Dónde está...?",
+        "en": "Where is...?"
+      },
+      {
+        "es": "Cerca",
+        "en": "Near"
+      },
+      {
+        "es": "Lejos",
+        "en": "Far"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Dónde está el banco?",
+        "en": "Where is the bank?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Sigue derecho.",
+        "en": "Go straight."
+      },
+      {
+        "who": "Emma",
+        "es": "Gira a la izquierda en la esquina.",
+        "en": "Turn left at the corner."
+      },
+      {
+        "who": "Daniel",
+        "es": "El banco está cerca del parque.",
+        "en": "The bank is near the park."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "Where is the bank?",
+        "answer": "¿Dónde está el banco?",
+        "accepted": []
+      },
+      {
+        "en": "Go straight.",
+        "answer": "Sigue derecho.",
+        "accepted": []
+      },
+      {
+        "en": "Turn left at the corner.",
+        "answer": "Gira a la izquierda en la esquina.",
+        "accepted": []
+      },
+      {
+        "en": "The bank is near the park.",
+        "answer": "El banco está cerca del parque.",
+        "accepted": []
+      },
+      {
+        "en": "Turn right.",
+        "answer": "Gira a la derecha.",
+        "accepted": []
+      },
+      {
+        "en": "The school is far away.",
+        "answer": "La escuela está lejos.",
+        "accepted": []
+      },
+      {
+        "en": "Where is the pharmacy?",
+        "answer": "¿Dónde está la farmacia?",
+        "accepted": []
+      },
+      {
+        "en": "The hospital is next to the bank.",
+        "answer": "El hospital está al lado del banco.",
+        "accepted": []
+      },
+      {
+        "en": "Walk two blocks.",
+        "answer": "Camina dos cuadras.",
+        "accepted": []
+      },
+      {
+        "en": "The bus stop is here.",
+        "answer": "La parada de autobús está aquí.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 6 · Everyday situations",
+    "spanishTitle": "Direcciones"
+  },
+  {
+    "id": 28,
+    "name": "Shopping and prices",
+    "unit": "Everyday situations",
+    "goal": "Ask prices and shop politely.",
+    "rule": "¿Cuánto cuesta...? asks a price; cuesta... gives the price. Use ¿Tiene...? in a more formal shopping context.",
+    "scene": "shop",
+    "vocab": [
+      {
+        "es": "¿Cuánto cuesta...?",
+        "en": "How much...?"
+      },
+      {
+        "es": "Precio",
+        "en": "Price"
+      },
+      {
+        "es": "Barato",
+        "en": "Cheap"
+      },
+      {
+        "es": "Caro",
+        "en": "Expensive"
+      },
+      {
+        "es": "Talla",
+        "en": "Size"
+      },
+      {
+        "es": "Necesito...",
+        "en": "I need..."
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Cuánto cuesta esta camisa?",
+        "en": "How much is this shirt?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Cuesta diez dólares.",
+        "en": "It is ten dollars."
+      },
+      {
+        "who": "Emma",
+        "es": "¿Tienes una talla más grande?",
+        "en": "Do you have a larger size?"
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Gracias!",
+        "en": "Thank you!"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "How much is this shirt?",
+        "answer": "¿Cuánto cuesta esta camisa?",
+        "accepted": []
+      },
+      {
+        "en": "It is ten dollars.",
+        "answer": "Cuesta diez dólares.",
+        "accepted": []
+      },
+      {
+        "en": "Do you have a larger size?",
+        "answer": "¿Tienes una talla más grande?",
+        "accepted": []
+      },
+      {
+        "en": "This store is expensive.",
+        "answer": "Esta tienda es cara.",
+        "accepted": []
+      },
+      {
+        "en": "I need a pair of shoes.",
+        "answer": "Necesito un par de zapatos.",
+        "accepted": []
+      },
+      {
+        "en": "That dress is cheap.",
+        "answer": "Ese vestido es barato.",
+        "accepted": []
+      },
+      {
+        "en": "I want a blue shirt.",
+        "answer": "Quiero una camisa azul.",
+        "accepted": []
+      },
+      {
+        "en": "The price is good.",
+        "answer": "El precio es bueno.",
+        "accepted": []
+      },
+      {
+        "en": "How much are these pants?",
+        "answer": "¿Cuánto cuestan estos pantalones?",
+        "accepted": []
+      },
+      {
+        "en": "I have twenty dollars.",
+        "answer": "Tengo veinte dólares.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 6 · Everyday situations",
+    "spanishTitle": "Compras"
+  },
+  {
+    "id": 29,
+    "name": "Food and drinks",
+    "unit": "Everyday situations",
+    "goal": "Order food and drinks in Spanish.",
+    "rule": "Quisiera / me gustaría can politely express what you would like. Quiero means “I want.” Foods usually take Spanish articles according to context.",
+    "scene": "cafe",
+    "vocab": [
+      {
+        "es": "Agua",
+        "en": "Water"
+      },
+      {
+        "es": "Arroz",
+        "en": "Rice"
+      },
+      {
+        "es": "Pollo",
+        "en": "Chicken"
+      },
+      {
+        "es": "Café",
+        "en": "Coffee"
+      },
+      {
+        "es": "Jugo",
+        "en": "Juice"
+      },
+      {
+        "es": "Me gustaría",
+        "en": "I would like"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Me gustaría un poco de agua.",
+        "en": "I would like some water."
+      },
+      {
+        "who": "Daniel",
+        "es": "Quiero arroz y pollo.",
+        "en": "I want rice and chicken."
+      },
+      {
+        "who": "Emma",
+        "es": "¿Te gusta el jugo?",
+        "en": "Do you like juice?"
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Gracias!",
+        "en": "Thank you!"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I would like some water.",
+        "answer": "Me gustaría un poco de agua.",
+        "accepted": []
+      },
+      {
+        "en": "I want rice and chicken.",
+        "answer": "Quiero arroz y pollo.",
+        "accepted": []
+      },
+      {
+        "en": "Do you like juice?",
+        "answer": "¿Te gusta el jugo?",
+        "accepted": []
+      },
+      {
+        "en": "My aunt makes soup.",
+        "answer": "Mi tía prepara sopa.",
+        "accepted": []
+      },
+      {
+        "en": "I need a glass of milk.",
+        "answer": "Necesito un vaso de leche.",
+        "accepted": []
+      },
+      {
+        "en": "He eats eggs for breakfast.",
+        "answer": "Él desayuna huevos.",
+        "accepted": []
+      },
+      {
+        "en": "She drinks hot tea.",
+        "answer": "Ella bebe té caliente.",
+        "accepted": []
+      },
+      {
+        "en": "We eat fish on Fridays.",
+        "answer": "Nosotros comemos pescado los viernes.",
+        "accepted": []
+      },
+      {
+        "en": "My brother wants an apple.",
+        "answer": "Mi hermano quiere una manzana.",
+        "accepted": []
+      },
+      {
+        "en": "The food is delicious.",
+        "answer": "La comida está deliciosa.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 6 · Everyday situations",
+    "spanishTitle": "Comida y bebida"
+  },
+  {
+    "id": 30,
+    "name": "Some and quantities",
+    "unit": "Everyday situations",
+    "goal": "Express some, any and small quantities.",
+    "rule": "Algunas = some (feminine plural); un poco de = a little. In Spanish, quantity words must agree where appropriate.",
+    "scene": "cafe",
+    "vocab": [
+      {
+        "es": "Un poco de agua",
+        "en": "Some water"
+      },
+      {
+        "es": "Algo de leche",
+        "en": "Any milk"
+      },
+      {
+        "es": "Muchas manzanas",
+        "en": "Many apples"
+      },
+      {
+        "es": "Mucho arroz",
+        "en": "Much rice"
+      },
+      {
+        "es": "Un poco",
+        "en": "A little"
+      },
+      {
+        "es": "Unos pocos",
+        "en": "A few"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Tenemos algunas manzanas.",
+        "en": "We have some apples."
+      },
+      {
+        "who": "Daniel",
+        "es": "¿Tienes leche?",
+        "en": "Do you have any milk?"
+      },
+      {
+        "who": "Emma",
+        "es": "Necesito un poco de azúcar.",
+        "en": "I need a little sugar."
+      },
+      {
+        "who": "Daniel",
+        "es": "Hay unas pocas naranjas.",
+        "en": "There are a few oranges."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "We have some apples.",
+        "answer": "Tenemos algunas manzanas.",
+        "accepted": []
+      },
+      {
+        "en": "Do you have any milk?",
+        "answer": "¿Tienes leche?",
+        "accepted": []
+      },
+      {
+        "en": "I need a little sugar.",
+        "answer": "Necesito un poco de azúcar.",
+        "accepted": []
+      },
+      {
+        "en": "There are a few oranges.",
+        "answer": "Hay unas pocas naranjas.",
+        "accepted": []
+      },
+      {
+        "en": "I don't have any bread.",
+        "answer": "No tengo pan.",
+        "accepted": []
+      },
+      {
+        "en": "She has a lot of water.",
+        "answer": "Ella tiene mucha agua.",
+        "accepted": []
+      },
+      {
+        "en": "There are many chairs.",
+        "answer": "Hay muchas sillas.",
+        "accepted": []
+      },
+      {
+        "en": "I need some rice.",
+        "answer": "Necesito un poco de arroz.",
+        "accepted": []
+      },
+      {
+        "en": "Are there any eggs?",
+        "answer": "¿Hay huevos?",
+        "accepted": []
+      },
+      {
+        "en": "We have some new books.",
+        "answer": "Tenemos algunos libros nuevos.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 6 · Everyday situations",
+    "spanishTitle": "Cantidades"
+  },
+  {
+    "id": 31,
+    "name": "Poder: can and cannot",
+    "unit": "Actions and experiences",
+    "goal": "Use poder to say what you can or cannot do.",
+    "rule": "Poder is irregular: puedo (I can), puedes (you can), puede (he/she can). Follow it with the infinitive: puedo nadar.",
+    "scene": "classroom",
+    "vocab": [
+      {
+        "es": "Yo puedo",
+        "en": "I can"
+      },
+      {
+        "es": "Yo no puedo",
+        "en": "I can't"
+      },
+      {
+        "es": "¿Puedes...?",
+        "en": "Can you...?"
+      },
+      {
+        "es": "Nadar",
+        "en": "Swim"
+      },
+      {
+        "es": "Conducir",
+        "en": "Drive"
+      },
+      {
+        "es": "Ayudar",
+        "en": "Help"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Sé nadar.",
+        "en": "I can swim."
+      },
+      {
+        "who": "Daniel",
+        "es": "No sé conducir.",
+        "en": "I can't drive."
+      },
+      {
+        "who": "Emma",
+        "es": "¿Puedes ayudarme?",
+        "en": "Can you help me?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Sí, puedo.",
+        "en": "Yes, I can."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I can swim.",
+        "answer": "Sé nadar.",
+        "accepted": []
+      },
+      {
+        "en": "I can't drive.",
+        "answer": "No sé conducir.",
+        "accepted": [
+          "No puedo conducir."
+        ]
+      },
+      {
+        "en": "Can you help me?",
+        "answer": "¿Puedes ayudarme?",
+        "accepted": []
+      },
+      {
+        "en": "My cousin can sing.",
+        "answer": "Mi primo puede cantar.",
+        "accepted": []
+      },
+      {
+        "en": "She can't cook.",
+        "answer": "Ella no sabe cocinar.",
+        "accepted": []
+      },
+      {
+        "en": "Can your brother read English?",
+        "answer": "¿Tu hermano puede leer inglés?",
+        "accepted": []
+      },
+      {
+        "en": "We can go tomorrow.",
+        "answer": "Nosotros podemos ir mañana.",
+        "accepted": []
+      },
+      {
+        "en": "They can't enter.",
+        "answer": "Ellos no pueden entrar.",
+        "accepted": []
+      },
+      {
+        "en": "My mother can dance.",
+        "answer": "Mi madre sabe bailar.",
+        "accepted": []
+      },
+      {
+        "en": "Can I open the window?",
+        "answer": "¿Puedo abrir la ventana?",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 7 · Actions and experiences",
+    "spanishTitle": "Poder"
+  },
+  {
+    "id": 32,
+    "name": "Present progressive",
+    "unit": "Actions and experiences",
+    "goal": "Talk about actions happening now.",
+    "rule": "To describe what is happening now, use estar + gerund: estoy leyendo, ella está cocinando, ellos están jugando.",
+    "scene": "park",
+    "vocab": [
+      {
+        "es": "Estoy leyendo",
+        "en": "I am reading"
+      },
+      {
+        "es": "Ella está cocinando",
+        "en": "She is cooking"
+      },
+      {
+        "es": "Ellos están jugando",
+        "en": "They are playing"
+      },
+      {
+        "es": "Estamos caminando",
+        "en": "We are walking"
+      },
+      {
+        "es": "Ahora",
+        "en": "Now"
+      },
+      {
+        "es": "En este momento",
+        "en": "At the moment"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Estoy leyendo ahora.",
+        "en": "I am reading now."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella está cocinando la cena.",
+        "en": "She is cooking dinner."
+      },
+      {
+        "who": "Emma",
+        "es": "Ellos están jugando fútbol.",
+        "en": "They are playing soccer."
+      },
+      {
+        "who": "Daniel",
+        "es": "Estamos caminando a casa.",
+        "en": "We are walking home."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I am reading now.",
+        "answer": "Estoy leyendo ahora.",
+        "accepted": []
+      },
+      {
+        "en": "She is cooking dinner.",
+        "answer": "Ella está cocinando la cena.",
+        "accepted": []
+      },
+      {
+        "en": "They are playing soccer.",
+        "answer": "Ellos están jugando fútbol.",
+        "accepted": []
+      },
+      {
+        "en": "We are walking home.",
+        "answer": "Estamos caminando a casa.",
+        "accepted": []
+      },
+      {
+        "en": "My brother is sleeping.",
+        "answer": "Mi hermano está durmiendo.",
+        "accepted": []
+      },
+      {
+        "en": "The children are singing.",
+        "answer": "Los niños están cantando.",
+        "accepted": []
+      },
+      {
+        "en": "I am writing an email.",
+        "answer": "Estoy escribiendo un correo.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt is working.",
+        "answer": "Mi tía está trabajando.",
+        "accepted": []
+      },
+      {
+        "en": "The dog is running.",
+        "answer": "El perro está corriendo.",
+        "accepted": []
+      },
+      {
+        "en": "You are learning English.",
+        "answer": "Tú estás aprendiendo inglés.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 7 · Actions and experiences",
+    "spanishTitle": "Estoy haciendo..."
+  },
+  {
+    "id": 33,
+    "name": "Present progressive questions",
+    "unit": "Actions and experiences",
+    "goal": "Ask what someone is doing right now.",
+    "rule": "For ongoing actions, ask ¿Qué estás haciendo? or ¿Está durmiendo tu hermano? Reply with estar + gerund.",
+    "scene": "park",
+    "vocab": [
+      {
+        "es": "¿Estás trabajando?",
+        "en": "Are you working?"
+      },
+      {
+        "es": "¿Está ella leyendo?",
+        "en": "Is she reading?"
+      },
+      {
+        "es": "¿Vienen ellos?",
+        "en": "Are they coming?"
+      },
+      {
+        "es": "¿Qué estás haciendo?",
+        "en": "What are you doing?"
+      },
+      {
+        "es": "Ahora mismo",
+        "en": "Right now"
+      },
+      {
+        "es": "Escuchar",
+        "en": "Listen"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¿Qué estás haciendo?",
+        "en": "What are you doing?"
+      },
+      {
+        "who": "Daniel",
+        "es": "Estoy leyendo un libro.",
+        "en": "I am reading a book."
+      },
+      {
+        "who": "Emma",
+        "es": "¿Está durmiendo tu hermano?",
+        "en": "Is your brother sleeping?"
+      },
+      {
+        "who": "Daniel",
+        "es": "No, él está trabajando.",
+        "en": "No, he is working."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "What are you doing?",
+        "answer": "¿Qué estás haciendo?",
+        "accepted": []
+      },
+      {
+        "en": "I am reading a book.",
+        "answer": "Estoy leyendo un libro.",
+        "accepted": []
+      },
+      {
+        "en": "Is your brother sleeping?",
+        "answer": "¿Está durmiendo tu hermano?",
+        "accepted": []
+      },
+      {
+        "en": "No, he is working.",
+        "answer": "No, él está trabajando.",
+        "accepted": []
+      },
+      {
+        "en": "Are they listening?",
+        "answer": "¿Ellos están escuchando?",
+        "accepted": []
+      },
+      {
+        "en": "Is it raining now?",
+        "answer": "¿Está lloviendo ahora?",
+        "accepted": []
+      },
+      {
+        "en": "Is your aunt cooking?",
+        "answer": "¿Tu tía está cocinando?",
+        "accepted": []
+      },
+      {
+        "en": "Are we arriving late?",
+        "answer": "¿Estamos llegando tarde?",
+        "accepted": []
+      },
+      {
+        "en": "Who is singing?",
+        "answer": "¿Quién está cantando?",
+        "accepted": []
+      },
+      {
+        "en": "Why are you running?",
+        "answer": "¿Por qué estás corriendo?",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 7 · Actions and experiences",
+    "spanishTitle": "Preguntas sobre acciones"
+  },
+  {
+    "id": 34,
+    "name": "Weather and seasons",
+    "unit": "Actions and experiences",
+    "goal": "Describe weather conditions and seasons.",
+    "rule": "Hace calor and hace frío describe hot/cold weather. Está lloviendo means “It is raining.” Weather also uses estar/ser in other phrases.",
+    "scene": "park",
+    "vocab": [
+      {
+        "es": "Soleado",
+        "en": "Sunny"
+      },
+      {
+        "es": "Lluvioso",
+        "en": "Rainy"
+      },
+      {
+        "es": "Nublado",
+        "en": "Cloudy"
+      },
+      {
+        "es": "Caluroso",
+        "en": "Hot"
+      },
+      {
+        "es": "Frío",
+        "en": "Cold"
+      },
+      {
+        "es": "Ventoso",
+        "en": "Windy"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Hoy hace sol.",
+        "en": "It is sunny today."
+      },
+      {
+        "who": "Daniel",
+        "es": "Hace calor afuera.",
+        "en": "It is hot outside."
+      },
+      {
+        "who": "Emma",
+        "es": "Está lloviendo ahora.",
+        "en": "It is raining now."
+      },
+      {
+        "who": "Daniel",
+        "es": "Mañana estará nublado.",
+        "en": "Tomorrow will be cloudy."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "It is sunny today.",
+        "answer": "Hoy hace sol.",
+        "accepted": []
+      },
+      {
+        "en": "It is hot outside.",
+        "answer": "Hace calor afuera.",
+        "accepted": []
+      },
+      {
+        "en": "It is raining now.",
+        "answer": "Está lloviendo ahora.",
+        "accepted": []
+      },
+      {
+        "en": "Tomorrow will be cloudy.",
+        "answer": "Mañana estará nublado.",
+        "accepted": []
+      },
+      {
+        "en": "It is cold at night.",
+        "answer": "Hace frío por la noche.",
+        "accepted": []
+      },
+      {
+        "en": "The sky is dark.",
+        "answer": "El cielo está oscuro.",
+        "accepted": []
+      },
+      {
+        "en": "It is very windy today.",
+        "answer": "Hoy hace mucho viento.",
+        "accepted": []
+      },
+      {
+        "en": "I like cool weather.",
+        "answer": "Me gusta el clima fresco.",
+        "accepted": []
+      },
+      {
+        "en": "It is snowing in the mountains.",
+        "answer": "Está nevando en la montaña.",
+        "accepted": []
+      },
+      {
+        "en": "I need an umbrella.",
+        "answer": "Necesito un paraguas.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 7 · Actions and experiences",
+    "spanishTitle": "El clima"
+  },
+  {
+    "id": 35,
+    "name": "Transportation and travel",
+    "unit": "Actions and experiences",
+    "goal": "Explain how you travel and get around.",
+    "rule": "Travel is often expressed with en: en autobús, en carro; a pie means “on foot.” Carro is common in much of Latin America.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "En autobús",
+        "en": "By bus"
+      },
+      {
+        "es": "En carro",
+        "en": "By car"
+      },
+      {
+        "es": "A pie",
+        "en": "On foot"
+      },
+      {
+        "es": "Tren",
+        "en": "Train"
+      },
+      {
+        "es": "Aeropuerto",
+        "en": "Airport"
+      },
+      {
+        "es": "Boleto",
+        "en": "Ticket"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Voy al trabajo en autobús.",
+        "en": "I go to work by bus."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella viaja en carro.",
+        "en": "She travels by car."
+      },
+      {
+        "who": "Emma",
+        "es": "Vamos caminando a la escuela.",
+        "en": "We walk to school."
+      },
+      {
+        "who": "Daniel",
+        "es": "El tren sale a las nueve.",
+        "en": "The train leaves at nine."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I go to work by bus.",
+        "answer": "Voy al trabajo en autobús.",
+        "accepted": []
+      },
+      {
+        "en": "She travels by car.",
+        "answer": "Ella viaja en carro.",
+        "accepted": []
+      },
+      {
+        "en": "We walk to school.",
+        "answer": "Vamos caminando a la escuela.",
+        "accepted": []
+      },
+      {
+        "en": "The train leaves at nine.",
+        "answer": "El tren sale a las nueve.",
+        "accepted": []
+      },
+      {
+        "en": "I need a ticket.",
+        "answer": "Necesito un boleto.",
+        "accepted": []
+      },
+      {
+        "en": "The airport is far away.",
+        "answer": "El aeropuerto está lejos.",
+        "accepted": []
+      },
+      {
+        "en": "My sister drives to the hospital.",
+        "answer": "Mi hermana conduce al hospital.",
+        "accepted": []
+      },
+      {
+        "en": "Where is the station?",
+        "answer": "¿Dónde está la estación?",
+        "accepted": []
+      },
+      {
+        "en": "They travel by plane.",
+        "answer": "Ellos viajan en avión.",
+        "accepted": []
+      },
+      {
+        "en": "The bus arrives early.",
+        "answer": "El autobús llega temprano.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 7 · Actions and experiences",
+    "spanishTitle": "Transporte"
+  },
+  {
+    "id": 36,
+    "name": "Estaba and estaban",
+    "unit": "Past and future",
+    "goal": "Describe how people were or felt in the past.",
+    "rule": "Estaba/estaban are imperfect forms of estar: yo estaba, ella estaba, nosotros estábamos, ellos estaban. They often describe past states.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Yo estaba o era",
+        "en": "I was"
+      },
+      {
+        "es": "Ella estaba o era",
+        "en": "She was"
+      },
+      {
+        "es": "Nosotros estábamos",
+        "en": "We were"
+      },
+      {
+        "es": "Ellos estaban",
+        "en": "They were"
+      },
+      {
+        "es": "Ayer",
+        "en": "Yesterday"
+      },
+      {
+        "es": "Anoche",
+        "en": "Last night"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Ayer estaba en casa.",
+        "en": "I was at home yesterday."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella estaba feliz.",
+        "en": "She was happy."
+      },
+      {
+        "who": "Emma",
+        "es": "Estábamos en la iglesia.",
+        "en": "We were at church."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ellos estaban cansados.",
+        "en": "They were tired."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I was at home yesterday.",
+        "answer": "Ayer estaba en casa.",
+        "accepted": []
+      },
+      {
+        "en": "She was happy.",
+        "answer": "Ella estaba feliz.",
+        "accepted": []
+      },
+      {
+        "en": "We were at church.",
+        "answer": "Estábamos en la iglesia.",
+        "accepted": []
+      },
+      {
+        "en": "They were tired.",
+        "answer": "Ellos estaban cansados.",
+        "accepted": []
+      },
+      {
+        "en": "My brother was busy.",
+        "answer": "Mi hermano estaba ocupado.",
+        "accepted": []
+      },
+      {
+        "en": "The restaurant was closed.",
+        "answer": "El restaurante estaba cerrado.",
+        "accepted": []
+      },
+      {
+        "en": "Were you at school?",
+        "answer": "¿Estabas en la escuela?",
+        "accepted": []
+      },
+      {
+        "en": "We were not ready.",
+        "answer": "No estábamos listos.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt was a teacher.",
+        "answer": "Mi tía era maestra.",
+        "accepted": []
+      },
+      {
+        "en": "The children were at the park.",
+        "answer": "Los niños estaban en el parque.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 8 · Past and future",
+    "spanishTitle": "Estaba y estaban"
+  },
+  {
+    "id": 37,
+    "name": "Past tense: regular verbs",
+    "unit": "Past and future",
+    "goal": "Tell stories using regular past-tense forms.",
+    "rule": "Regular preterite forms include trabajé, visitamos, limpió and jugaron. The accent mark often changes the tense or person.",
+    "scene": "home",
+    "vocab": [
+      {
+        "es": "Trabajó",
+        "en": "Worked"
+      },
+      {
+        "es": "Visitó",
+        "en": "Visited"
+      },
+      {
+        "es": "Limpió",
+        "en": "Cleaned"
+      },
+      {
+        "es": "Vio",
+        "en": "Watched"
+      },
+      {
+        "es": "Jugó",
+        "en": "Played"
+      },
+      {
+        "es": "Estudió",
+        "en": "Studied"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Trabajé ayer.",
+        "en": "I worked yesterday."
+      },
+      {
+        "who": "Daniel",
+        "es": "Visitamos a nuestra tía.",
+        "en": "We visited our aunt."
+      },
+      {
+        "who": "Emma",
+        "es": "Ella limpió la cocina.",
+        "en": "She cleaned the kitchen."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ellos jugaron fútbol.",
+        "en": "They played soccer."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I worked yesterday.",
+        "answer": "Trabajé ayer.",
+        "accepted": []
+      },
+      {
+        "en": "We visited our aunt.",
+        "answer": "Visitamos a nuestra tía.",
+        "accepted": []
+      },
+      {
+        "en": "She cleaned the kitchen.",
+        "answer": "Ella limpió la cocina.",
+        "accepted": []
+      },
+      {
+        "en": "They played soccer.",
+        "answer": "Ellos jugaron fútbol.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin studied English.",
+        "answer": "Mi primo estudió inglés.",
+        "accepted": []
+      },
+      {
+        "en": "We watched a movie last night.",
+        "answer": "Miramos una película anoche.",
+        "accepted": []
+      },
+      {
+        "en": "He called his father.",
+        "answer": "Él llamó a su padre.",
+        "accepted": []
+      },
+      {
+        "en": "My mother cooked rice.",
+        "answer": "Mi madre cocinó arroz.",
+        "accepted": []
+      },
+      {
+        "en": "I walked in the park.",
+        "answer": "Caminé en el parque.",
+        "accepted": []
+      },
+      {
+        "en": "My sister opened the door.",
+        "answer": "Mi hermana abrió la puerta.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 8 · Past and future",
+    "spanishTitle": "Pasado regular"
+  },
+  {
+    "id": 38,
+    "name": "Past tense: irregular verbs",
+    "unit": "Past and future",
+    "goal": "Use a few important irregular past-tense verbs.",
+    "rule": "Common irregular preterite forms include fui (I went), comió (she ate; regular form), vimos (we saw) and compró (he bought; regular form). Learn common irregular verbs one by one.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "Fue",
+        "en": "Went"
+      },
+      {
+        "es": "Comió",
+        "en": "Ate"
+      },
+      {
+        "es": "Vio",
+        "en": "Saw"
+      },
+      {
+        "es": "Compró",
+        "en": "Bought"
+      },
+      {
+        "es": "Tuvo",
+        "en": "Had"
+      },
+      {
+        "es": "Vino",
+        "en": "Came"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Fui al mercado.",
+        "en": "I went to the market."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella comió una manzana.",
+        "en": "She ate an apple."
+      },
+      {
+        "who": "Emma",
+        "es": "Vimos a nuestros amigos.",
+        "en": "We saw our friends."
+      },
+      {
+        "who": "Daniel",
+        "es": "Él compró un libro.",
+        "en": "He bought a book."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I went to the market.",
+        "answer": "Fui al mercado.",
+        "accepted": []
+      },
+      {
+        "en": "She ate an apple.",
+        "answer": "Ella comió una manzana.",
+        "accepted": []
+      },
+      {
+        "en": "We saw our friends.",
+        "answer": "Vimos a nuestros amigos.",
+        "accepted": []
+      },
+      {
+        "en": "He bought a book.",
+        "answer": "Él compró un libro.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt came yesterday.",
+        "answer": "Mi tía vino ayer.",
+        "accepted": []
+      },
+      {
+        "en": "I had a good idea.",
+        "answer": "Tuve una buena idea.",
+        "accepted": []
+      },
+      {
+        "en": "My brother drank water.",
+        "answer": "Mi hermano tomó agua.",
+        "accepted": []
+      },
+      {
+        "en": "They did the homework.",
+        "answer": "Ellos hicieron la tarea.",
+        "accepted": []
+      },
+      {
+        "en": "We went to church.",
+        "answer": "Nosotros fuimos a la iglesia.",
+        "accepted": []
+      },
+      {
+        "en": "My cousin wrote a letter.",
+        "answer": "Mi prima escribió una carta.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 8 · Past and future",
+    "spanishTitle": "Pasado irregular"
+  },
+  {
+    "id": 39,
+    "name": "Future plans with ir a",
+    "unit": "Past and future",
+    "goal": "Talk about future intentions with ir a + infinitive.",
+    "rule": "Use a form of ir + a + infinitive: voy a estudiar, va a viajar, vamos a cocinar. It means “going to” do something.",
+    "scene": "city",
+    "vocab": [
+      {
+        "es": "Voy a",
+        "en": "I am going to"
+      },
+      {
+        "es": "Ella va a",
+        "en": "She is going to"
+      },
+      {
+        "es": "Vamos a",
+        "en": "We are going to"
+      },
+      {
+        "es": "Mañana",
+        "en": "Tomorrow"
+      },
+      {
+        "es": "La próxima semana",
+        "en": "Next week"
+      },
+      {
+        "es": "Plan",
+        "en": "Plan"
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "Voy a estudiar mañana.",
+        "en": "I am going to study tomorrow."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ella va a viajar.",
+        "en": "She is going to travel."
+      },
+      {
+        "who": "Emma",
+        "es": "Vamos a cocinar esta noche.",
+        "en": "We are going to cook tonight."
+      },
+      {
+        "who": "Daniel",
+        "es": "Ellos van a visitarnos.",
+        "en": "They are going to visit us."
+      }
+    ],
+    "exercises": [
+      {
+        "en": "I am going to study tomorrow.",
+        "answer": "Voy a estudiar mañana.",
+        "accepted": []
+      },
+      {
+        "en": "She is going to travel.",
+        "answer": "Ella va a viajar.",
+        "accepted": []
+      },
+      {
+        "en": "We are going to cook tonight.",
+        "answer": "Vamos a cocinar esta noche.",
+        "accepted": []
+      },
+      {
+        "en": "They are going to visit us.",
+        "answer": "Ellos van a visitarnos.",
+        "accepted": []
+      },
+      {
+        "en": "My brother is going to buy a car.",
+        "answer": "Mi hermano va a comprar un carro.",
+        "accepted": []
+      },
+      {
+        "en": "Are you going to work on Monday?",
+        "answer": "¿Vas a trabajar el lunes?",
+        "accepted": []
+      },
+      {
+        "en": "I am not going to go out today.",
+        "answer": "No voy a salir hoy.",
+        "accepted": []
+      },
+      {
+        "en": "My aunt is going to make soup.",
+        "answer": "Mi tía va a preparar sopa.",
+        "accepted": []
+      },
+      {
+        "en": "We are going to read together.",
+        "answer": "Vamos a leer juntos.",
+        "accepted": []
+      },
+      {
+        "en": "Next month I am going to save money.",
+        "answer": "El próximo mes voy a ahorrar dinero.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 8 · Past and future",
+    "spanishTitle": "Futuro con ir a"
+  },
+  {
+    "id": 40,
+    "name": "Real-world conversations",
+    "unit": "Past and future",
+    "goal": "Put together greetings, requests, past experiences and future plans.",
+    "rule": "Mix present, past and future depending on when something happens: estoy bien, ayer fui, mañana voy a estudiar. Speak naturally, not word by word.",
+    "scene": "cafe",
+    "vocab": [
+      {
+        "es": "¿Cómo estuvo tu día?",
+        "en": "How was your day?"
+      },
+      {
+        "es": "Estoy bien.",
+        "en": "I am fine."
+      },
+      {
+        "es": "Yo fui...",
+        "en": "I went..."
+      },
+      {
+        "es": "Necesito ayuda.",
+        "en": "I need help."
+      },
+      {
+        "es": "Nos vemos mañana.",
+        "en": "See you tomorrow."
+      },
+      {
+        "es": "Dios te bendiga.",
+        "en": "God bless you."
+      }
+    ],
+    "dialog": [
+      {
+        "who": "Emma",
+        "es": "¡Hola!",
+        "en": "Hello!"
+      },
+      {
+        "who": "Daniel",
+        "es": "¿Cómo estás?",
+        "en": "How are you?"
+      },
+      {
+        "who": "Emma",
+        "es": "Voy a estudiar mañana.",
+        "en": "I am going to study tomorrow."
+      },
+      {
+        "who": "Daniel",
+        "es": "¡Gracias!",
+        "en": "Thank you!"
+      },
+      {
+        "who": "Emma",
+        "es": "¡Adiós!",
+        "en": "Goodbye!"
+      }
+    ],
+    "exercises": [
+      {
+        "en": "How was your day?",
+        "answer": "¿Cómo estuvo tu día?",
+        "accepted": []
+      },
+      {
+        "en": "I am fine, thank you.",
+        "answer": "Estoy bien, gracias.",
+        "accepted": []
+      },
+      {
+        "en": "Yesterday I went to the bank.",
+        "answer": "Ayer fui al banco.",
+        "accepted": []
+      },
+      {
+        "en": "Can you help me?",
+        "answer": "¿Puedes ayudarme?",
+        "accepted": []
+      },
+      {
+        "en": "I am going to study tomorrow.",
+        "answer": "Voy a estudiar mañana.",
+        "accepted": []
+      },
+      {
+        "en": "My sister is cooking now.",
+        "answer": "Mi hermana está cocinando ahora.",
+        "accepted": []
+      },
+      {
+        "en": "See you tomorrow.",
+        "answer": "Nos vemos mañana.",
+        "accepted": []
+      },
+      {
+        "en": "Thank you very much for your help.",
+        "answer": "Muchas gracias por tu ayuda.",
+        "accepted": []
+      },
+      {
+        "en": "My father works on Mondays.",
+        "answer": "Mi padre trabaja los lunes.",
+        "accepted": []
+      },
+      {
+        "en": "God bless you.",
+        "answer": "Dios te bendiga.",
+        "accepted": []
+      }
+    ],
+    "duration": "15–25 min",
+    "subtitle": "Unit 8 · Past and future",
+    "spanishTitle": "Conversaciones reales"
+  }
+]

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#132f43"><meta name="description" content="Learn Spanish with 40 lessons, animated conversations, Wikimedia pronunciation audio and 400 self-checking writing exercises.">
+<title>Spanish Step by Step — Dominican Edition</title>
+<link rel="icon" type="image/svg+xml" href="icon.svg"><link rel="manifest" href="manifest.webmanifest"><link rel="stylesheet" href="styles.css">
+<script defer src="content.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div class="site-shell">
+<header class="site-header">
+  <a class="brand" href="#inicio" id="brand"><span class="brand-icon">ES</span><span class="brand-txt"><strong>SPANISH STEP BY STEP</strong><small>Interactive textbook · Dominican listening edition</small></span></a>
+  <div class="header-right"><span class="header-note"><span class="dot"></span> 40 lessons</span><a class="header-link" href="Libro_completo.pdf" target="_blank" rel="noopener">Textbook PDF ↗</a></div>
+</header>
+<section class="hero" id="inicio">
+  <div class="hero-main"><div class="eyebrow">START FROM ZERO · LATIN AMERICAN SPANISH · 🇩🇴 DOMINICAN LISTENING</div><h1>Learn Spanish <em>the Dominican way.</em></h1><p>Read, watch an animated conversation, listen to real Dominican pronunciation samples, and practice writing. Learn standard Spanish while training your ear for Dominican speech.</p><div class="hero-tags"><span>📖 40 lessons</span><span>🎬 40 animated scenes</span><span>✍️ 400 exercises</span><span>🇩🇴 Dominican listening tips</span></div></div>
+  <div class="progress-panel"><span class="progress-title">Your progress</span><strong id="progressPercent">0%</strong><div class="meter" aria-label="Course progress"><span id="overallBar"></span></div><small id="progressCaption">0 de 400 exercises aprobados</small><div class="progress-trophies" id="trophyCount">🏆 0 lessons completed</div></div>
+</section>
+<div class="main-layout">
+  <aside class="sidebar" aria-label="Lesson index">
+   <div class="sidebar-head"><div><strong>Course contents</strong><small>8 units · 40 lessons</small></div><span class="book-icon">📚</span></div>
+   <label class="search-label" for="lessonSearch">Search lessons</label><input id="lessonSearch" class="lesson-search" type="search" placeholder="Try: family, past, food…" autocomplete="off">
+   <div class="lesson-list" id="lessonList"></div>
+  </aside>
+  <main class="learning-area" id="learningArea">
+   <div class="lesson-header"><div><div class="lesson-kicker" id="lessonTag">LESSON 01</div><h2 id="lessonTitle">Greetings and introductions</h2><p id="lessonSubtitle">First conversations</p></div><div class="lesson-trophy" id="lessonTrophy" hidden title="Lesson completed">🏆<span>PASSED</span></div></div>
+   <div class="tabs" id="tabs" role="tablist" aria-label="Lesson content"><button class="tab active" type="button" data-tab="learn" role="tab" aria-selected="true">📖 Textbook</button><button class="tab" type="button" data-tab="video" role="tab" aria-selected="false">🎬 Animated video</button><button class="tab" type="button" data-tab="practice" role="tab" aria-selected="false">✍️ Workbook</button></div>
+   <div id="content" aria-live="polite"></div>
+   <div class="lesson-bottom-nav"><button id="prevLesson" type="button" class="outline-btn">← Previous lesson</button><span id="bottomPage">01 / 40</span><button id="nextLesson" type="button" class="primary-btn">Next lesson →</button></div>
+  </main>
+</div>
+<footer class="site-footer"><strong>SPANISH STEP BY STEP</strong><p>Dominican accent edition. One verified recording features Dominican Spanish; other human clips are not certified Dominican. Synthetic device speech tries es-DO first and otherwise identifies the fallback. All original recording credits are linked.</p><button type="button" class="text-btn" id="resetProgress">Reset my progress</button><span>Made for learning one step at a time. ✨</span></footer>
+</div>
+</body></html>

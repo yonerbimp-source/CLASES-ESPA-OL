@@ -1,0 +1,17 @@
+{
+  "name": "Spanish Step by Step — Complete Course",
+  "short_name": "Spanish Course",
+  "description": "40 Spanish lessons for English speakers, 400 exercises, animated conversations",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f4f7f9",
+  "theme_color": "#132f43",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
